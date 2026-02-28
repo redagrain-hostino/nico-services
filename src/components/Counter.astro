@@ -1,0 +1,112 @@
+---
+const counters = [
+    {
+        count: "3412",
+        label: "Clients satisfaits",
+        iconSrc:
+            "https://nico-services.be/wp-content/uploads/2020/05/Forme-2.png",
+    },
+    {
+        count: "3478",
+        label: "Interventions réussies",
+        iconSrc:
+            "https://nico-services.be/wp-content/uploads/2020/05/Forme-4.png",
+    },
+];
+---
+
+<section class="counter-section">
+    <div class="counter-container">
+        <ul class="counter-list">
+            {
+                counters.map((item) => (
+                    <li class="counter-item">
+                        <img
+                            src={item.iconSrc}
+                            alt={item.label}
+                            class="counter-icon"
+                        />
+                        <div class="counter-text-wrapper">
+                            <h5 class="counter-number">{item.count}</h5>
+                            <p class="counter-label">{item.label}</p>
+                        </div>
+                    </li>
+                ))
+            }
+        </ul>
+    </div>
+</section>
+
+<style>
+    .counter-section {
+        padding: 40px 0;
+        margin-top: 50px;
+    }
+
+    .counter-container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 15px;
+    }
+
+    .counter-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 40px;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .counter-item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex: 1 1 calc(50% - 40px);
+        max-width: 300px;
+    }
+
+    .counter-icon {
+        margin-right: 15px;
+        max-width: 50px; /* Base size assuming original icons */
+        height: auto;
+    }
+
+    .counter-text-wrapper {
+        text-align: left;
+    }
+
+    .counter-number {
+        font-size: 24px;
+        font-weight: 700;
+        color: #061d57;
+        margin: 0;
+        margin-bottom: 5px;
+        line-height: 1;
+    }
+
+    .counter-label {
+        font-size: 16px;
+        color: #6c757d;
+        margin: 0;
+        line-height: 1.2;
+    }
+
+    /* Mobile Responsiveness */
+    @media (max-width: 767px) {
+        .counter-section {
+            padding: 20px 0;
+            margin-top: 20px;
+        }
+
+        .counter-list {
+            gap: 20px;
+        }
+
+        .counter-item {
+            flex: 1 1 100%;
+        }
+    }
+</style>

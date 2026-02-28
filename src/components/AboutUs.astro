@@ -1,0 +1,128 @@
+---
+
+---
+
+<section class="about-section">
+    <div class="about-container">
+        <!-- Text Content -->
+        <div class="about-content">
+            <h2 class="about-title">Qui sommes nous ?</h2>
+            <div class="about-text">
+                <p>
+                    Nico services une entreprise Belge disposant de techniciens
+                    à travers toute la Belgique. Nous réalisons vos travaux de
+                    chauffage, plomberie, débouchage, ou encore de serrurerie.
+                </p>
+                <p>
+                    Nous sommes également experts en plomberie et débouchage de
+                    canalisation afin de vous faire une prestation impeccable
+                    dans les règles de l’art. Notre premier but est de répondre
+                    à vos besoins urgents ou sur rendez-vous, et de trouver
+                    ensemble des solutions sans tarder.
+                </p>
+                <p>
+                    Rapides, Efficaces &amp; Précis. Nous accordons une
+                    attention particulière à vos exigences et effectuons un
+                    travail qui ne souffre d’aucun manquement. Nous offrons une
+                    garantie omnium de 24 mois pour tous les types de travaux.
+                </p>
+            </div>
+        </div>
+
+        <!-- Image -->
+        <div class="about-image-wrapper">
+            <img
+                src="https://nico-services.be/wp-content/uploads/2023/05/Plombier-Nico-services-1024x575.jpg"
+                alt="Plombier Nico-services"
+                class="about-image"
+                srcset="https://nico-services.be/wp-content/uploads/2023/05/Plombier-Nico-services-1024x575.jpg 1024w, https://nico-services.be/wp-content/uploads/2023/05/Plombier-Nico-services-300x168.jpg 300w, https://nico-services.be/wp-content/uploads/2023/05/Plombier-Nico-services-768x431.jpg 768w, https://nico-services.be/wp-content/uploads/2023/05/Plombier-Nico-services.jpg 1355w"
+                sizes="(max-width: 1024px) 100vw, 1024px"
+            />
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Section Layout Equivalent to Elementor 52eadb9 */
+    .about-section {
+        margin-top: 100px;
+        margin-bottom: 100px;
+        padding: 0 10%;
+    }
+
+    .about-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        align-items: center;
+    }
+
+    /* Content Area */
+    .about-content {
+        flex: 1 1 45%;
+        min-width: 300px;
+    }
+
+    /* Heading (746851a) */
+    .about-title {
+        color: #061d57;
+        font-size: 55px;
+        font-weight: 900;
+        font-style: normal;
+        margin-top: 0;
+        margin-bottom: 20px;
+        line-height: 1.2;
+    }
+
+    /* Text (9a16627) */
+    .about-text {
+        color: #061d57;
+        font-size: 18px;
+        font-weight: 300;
+        line-height: 1.8em;
+    }
+
+    .about-text p {
+        margin-top: 0;
+        margin-bottom: 20px;
+    }
+
+    /* Image Area (5fb9f33, 6560dba) */
+    .about-image-wrapper {
+        flex: 1 1 45%;
+        min-width: 300px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .about-image {
+        max-width: 100%;
+        height: auto;
+        border-radius: 8px; /* Optional touch of modern softness */
+        display: block;
+    }
+
+    /* Mobile Responsiveness */
+    @media (max-width: 767px) {
+        .about-section {
+            margin-top: 50px;
+            margin-bottom: 0px;
+            padding: 0 15px; /* Replaces 0% 010% 0% 10% on mobile */
+        }
+
+        .about-container {
+            flex-direction: column;
+        }
+
+        .about-title {
+            font-size: 46px; /* Reduced from 55px on mobile */
+        }
+
+        .about-image-wrapper {
+            /* Elementor had .elementor-hidden-tablet for this column, meaning we might want to hide it on certain devices if strictly following original, but generally it's better to show it stacked on mobile. Let's keep it visible. */
+            width: 100%;
+            margin-top: 30px;
+        }
+    }
+</style>

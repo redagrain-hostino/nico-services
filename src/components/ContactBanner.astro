@@ -1,0 +1,151 @@
+---
+
+---
+
+<section class="contact-banner">
+    <div class="banner-container">
+        <!-- Red Section (INTERVENTIONS) -->
+        <div class="banner-red">
+            <div class="banner-content">
+                <h3>INTERVENTIONS 24h/24 7j/7</h3>
+                <p>
+                    Nous intervenons les jours féries, les week-ends, de jour et
+                    de nuit, toute la semaine. N'attendez plus pour nous
+                    contacter.
+                </p>
+            </div>
+        </div>
+
+        <!-- Blue Section (Contactez nous) -->
+        <div
+            class="banner-blue"
+            style="background-image: url('https://nico-services.be/wp-content/uploads/2020/05/Forme-24.png')"
+        >
+            <div class="banner-content">
+                <h3>Contactez nous</h3>
+                <a href="tel:+32472808035" class="banner-btn">Contactez-nous</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Section Layout */
+    .contact-banner {
+        width: 100%;
+        overflow: hidden; /* To handle internal slanted bleeding */
+        background-color: #f8f9fa; /* Safe fallback around container */
+    }
+
+    .banner-container {
+        display: flex;
+        width: 100%;
+        margin: 0 auto;
+        min-height: 258px;
+    }
+
+    /* Red Side */
+    .banner-red {
+        background-color: #2ed47d; /* Original .secondary */
+        flex: 7; /* Represents col-7 equivalent */
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        padding: 40px 60px 40px 10%;
+        position: relative;
+        z-index: 1;
+    }
+
+    .banner-red .banner-content {
+        max-width: 600px;
+        width: 100%;
+    }
+
+    /* Blue Side */
+    .banner-blue {
+        background-color: #005c9c; /* Original .primary */
+        flex: 3; /* Represents col-3 equivalent */
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 40px 10% 40px 60px;
+        position: relative;
+        background-position: center;
+        background-size: 131px;
+        background-repeat: no-repeat;
+        z-index: 2;
+    }
+
+    /* Slanted Diagonal Cut Effect */
+    .banner-blue::before {
+        content: "";
+        position: absolute;
+        left: -58px;
+        top: 0;
+        border-right: 0 solid transparent;
+        border-left: 58px solid transparent;
+        border-bottom: 258px solid #025b9c; /* Same as original CSS */
+        z-index: -1;
+    }
+
+    /* Typography */
+    .contact-banner h3 {
+        color: #fff;
+        font-weight: 500;
+        text-transform: uppercase;
+        font-size: 40px;
+        letter-spacing: 2px;
+        margin-top: 0;
+        margin-bottom: 20px;
+        line-height: 1.2;
+    }
+
+    .contact-banner p {
+        color: #fff;
+        font-size: 18px;
+        margin: 0;
+        line-height: 1.5;
+    }
+
+    /* Button */
+    .banner-btn {
+        background-color: #2ed47d; /* Secondary button */
+        color: #fff;
+        border-radius: 0;
+        padding: 12px 39px; /* slightly thickened for touch targets */
+        text-transform: uppercase;
+        letter-spacing: 4px;
+        text-decoration: none;
+        display: inline-block;
+        font-weight: 500;
+        transition: opacity 0.3s ease;
+        margin-top: 10px;
+    }
+
+    .banner-btn:hover {
+        opacity: 0.8;
+    }
+
+    /* Mobile Responsiveness */
+    @media (max-width: 991px) {
+        .banner-container {
+            flex-direction: column;
+        }
+
+        .banner-blue::before {
+            display: none; /* Remove slant on stacked mobile */
+        }
+
+        .banner-red,
+        .banner-blue {
+            flex: 1;
+            justify-content: center;
+            padding: 40px 20px;
+            text-align: left;
+        }
+
+        .contact-banner h3 {
+            font-size: 25px; /* From CSS mobile rules */
+        }
+    }
+</style>

@@ -1,0 +1,277 @@
+---
+const services = [
+    {
+        title: "Chauffage",
+        description:
+            "Dépannage, réparation, entretien pour chaudières, boilers, radiateurs, … Nous intervenons aussi bien pour les chaudières à mazout, que celles au gaz. Nos experts ne sont jamais loin de chez vous, toujours prêt à intervenir.",
+        imageSrc:
+            "https://nico-services.be/wp-content/uploads/2020/05/CHAUFFAGE.png",
+        imageSrcset:
+            "https://nico-services.be/wp-content/uploads/2020/05/CHAUFFAGE.png 469w, https://nico-services.be/wp-content/uploads/2020/05/CHAUFFAGE-300x300.png 300w, https://nico-services.be/wp-content/uploads/2020/05/CHAUFFAGE-150x150.png 150w",
+        href: "https://nico-services.be/fr/chauffage/",
+        imgSizeClass: "img-plomb-chauff",
+    },
+    {
+        title: "Plomberie",
+        description:
+            "Fuite d’eau, réparation tuyauterie, dégâts des eaux, production d’eau chaude, robinet qui fuit, wc qui coule, … Nos experts se feront un plaisir de vous trouver une solution simple, rapide et efficace à tous vos problèmes.",
+        imageSrc:
+            "https://nico-services.be/wp-content/uploads/2020/05/PLOMBERIE.png",
+        imageSrcset:
+            "https://nico-services.be/wp-content/uploads/2020/05/PLOMBERIE.png 469w, https://nico-services.be/wp-content/uploads/2020/05/PLOMBERIE-300x300.png 300w, https://nico-services.be/wp-content/uploads/2020/05/PLOMBERIE-150x150.png 150w",
+        href: "https://nico-services.be/fr/plomberie/",
+        imgSizeClass: "img-plomb-chauff",
+    },
+    {
+        title: "Fuite gaz",
+        description:
+            "Réparation, détection, dépannage de fuites de gaz. Vous détectez une odeur de gaz ? Contactez-nous, nous vous expliquons les démarches à suivre et nous arrivons dans les plus brefs délais.",
+        imageSrc: "https://nico-services.be/wp-content/uploads/2020/05/gaz.png",
+        imageSrcset:
+            "https://nico-services.be/wp-content/uploads/2020/05/gaz.png 469w, https://nico-services.be/wp-content/uploads/2020/05/gaz-300x300.png 300w, https://nico-services.be/wp-content/uploads/2020/05/gaz-150x150.png 150w",
+        href: "https://nico-services.be/index.php/fr/fuite-gaz/",
+        imgSizeClass: "img-plomb-chauff",
+    },
+    {
+        title: "Débouchage",
+        description:
+            "Nous intervenons pour tous vos travaux de débouchage. Egout, urinoir, WC, lavabo, sterfput, corniche, évier, … Nous débouchons vos tuyaux et canalisations et traitons ceux-ci après intervention afin d’éviter de nouvelles mauvaises surprises. Appelez Nico Services pour plus d’informations.",
+        imageSrc:
+            "https://nico-services.be/wp-content/uploads/2020/05/debouchage.png",
+        imageSrcset:
+            "https://nico-services.be/wp-content/uploads/2020/05/debouchage.png 469w, https://nico-services.be/wp-content/uploads/2020/05/debouchage-300x300.png 300w, https://nico-services.be/wp-content/uploads/2020/05/debouchage-150x150.png 150w",
+        href: "https://nico-services.be/index.php/fr/debouchage/",
+        imgSizeClass: "img-deb-serrur",
+    },
+    {
+        title: "Serrurerie",
+        description:
+            "Vous êtes enfermés chez vous ? Une porte claquée ? Vous avez oublié votre clé dans la porte ? Vous avez perdu votre clé ? Sans plus attendre, notre équipe arrive rapidement sur place pour vous ouvrir et remplacer la serrure de n’importe quelle porte (porte blindée, coffre-fort, etc.).",
+        imageSrc:
+            "https://nico-services.be/wp-content/uploads/2020/05/SERRURERIE-2.png",
+        imageSrcset:
+            "https://nico-services.be/wp-content/uploads/2020/05/SERRURERIE-2.png 469w, https://nico-services.be/wp-content/uploads/2020/05/SERRURERIE-2-300x300.png 300w, https://nico-services.be/wp-content/uploads/2020/05/SERRURERIE-2-150x150.png 150w",
+        href: "https://nico-services.be/index.php/fr/serrurerie/",
+        imgSizeClass: "img-deb-serrur",
+    },
+];
+---
+
+<section class="services-section">
+    <div class="services-container">
+        <!-- Section Title -->
+        <div class="services-header">
+            <h2 class="services-main-title">Nos services</h2>
+        </div>
+
+        <!-- First Row: Chauffage, Plomberie, Fuite gaz -->
+        <div class="services-grid services-grid-3">
+            {
+                services.slice(0, 3).map((service) => (
+                    <div class="service-card">
+                        <div class="service-image-wrapper">
+                            <img
+                                src={service.imageSrc}
+                                alt={service.title + " by Nico Services"}
+                                class={`service-image ${service.imgSizeClass}`}
+                                srcset={service.imageSrcset}
+                                sizes="(max-width: 469px) 100vw, 469px"
+                                width="469"
+                                height="469"
+                            />
+                        </div>
+                        <h3 class="service-title">{service.title}</h3>
+                        <div class="service-description">
+                            <p>{service.description}</p>
+                        </div>
+                        <a href={service.href} class="service-btn">
+                            Découvrir
+                        </a>
+                    </div>
+                ))
+            }
+        </div>
+        <!-- Spacer to separate the groups just like Elementor layout did visually -->
+
+        <!-- Second Row: Débouchage, Serrurerie -->
+        <div class="services-grid services-grid-2">
+            {
+                services.slice(3, 5).map((service) => (
+                    <div class="service-card">
+                        <div class="service-image-wrapper">
+                            <img
+                                src={service.imageSrc}
+                                alt={service.title + " Belgique Nico"}
+                                class={`service-image ${service.imgSizeClass}`}
+                                srcset={service.imageSrcset}
+                                sizes="(max-width: 469px) 100vw, 469px"
+                                width="469"
+                                height="469"
+                            />
+                        </div>
+                        <h3 class="service-title">{service.title}</h3>
+                        <div class="service-description">
+                            <p>{service.description}</p>
+                        </div>
+                        <a href={service.href} class="service-btn">
+                            Découvrir
+                        </a>
+                    </div>
+                ))
+            }
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Main Section wrapper (5f2d8ce) */
+    .services-section {
+        margin-top: 100px;
+        margin-bottom: 100px;
+        padding: 0 10%;
+    }
+
+    .services-container {
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    /* Section Heading (eb50e80) */
+    .services-main-title {
+        color: #061d57;
+        font-size: 55px;
+        font-weight: 900;
+        font-style: normal;
+        margin: 0;
+        text-align: center;
+    }
+
+    /* Grid Layouts to mimic nested Elementor columns */
+    .services-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+        justify-content: center;
+    }
+
+    /* Top Row has 3 items (33% each) */
+    .services-grid-3 .service-card {
+        flex: 1 1 calc(33.333% - 40px);
+        min-width: 280px;
+    }
+
+    /* Bottom Row has 2 items (50% each) */
+    .services-grid-2 .service-card {
+        flex: 1 1 calc(50% - 40px);
+        min-width: 280px;
+        max-width: 500px; /* To prevent them from becoming awkwardly wide */
+    }
+
+    /* Individual Card styling */
+    .service-card {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    /* Images */
+    .service-image-wrapper {
+        width: 100%;
+        display: flex;
+        justify-content: flex-start;
+        margin-bottom: 20px;
+    }
+
+    /* Match Elementor specific width percentages */
+    .img-plomb-chauff {
+        width: 36%;
+    }
+    .img-deb-serrur {
+        width: 28%;
+    }
+
+    .service-image {
+        height: auto;
+        display: block;
+    }
+
+    /* Service Titles (c179e8e, 1e28c14, 3528751, 8052f7f, 7676a81) */
+    .service-title {
+        color: #061d57;
+        font-size: 24px;
+        font-weight: 500;
+        font-style: normal;
+        margin-top: 0;
+        margin-bottom: 15px;
+    }
+
+    /* Text Description (35bcf89, 0b97945, d05ccf3, 7c3ffc2, 0fd4728) */
+    .service-description {
+        color: #061d57;
+        font-size: 18px;
+        font-weight: 300;
+        line-height: 1.8em;
+        margin-bottom: 25px;
+        flex-grow: 1; /* Pushes button to bottom if cards vary in height */
+    }
+
+    .service-description p {
+        margin: 0;
+    }
+
+    /* Button (5a1f7f2, 054d195, 6bd1131, 2e82ed1, 8d80a90) */
+    .service-btn {
+        font-size: 18px;
+        font-weight: 300;
+        background-color: var(--green, #2ed47d);
+        color: #ffffff;
+        padding: 12px 24px;
+        border-radius: 5px;
+        text-decoration: none;
+        display: inline-block;
+        transition: all 0.3s ease;
+    }
+
+    .service-btn:hover {
+        background-color: #061d57;
+    }
+
+    /* Mobile Responsiveness */
+    @media (max-width: 767px) {
+        .services-section {
+            margin-top: 60px;
+            margin-bottom: 0px;
+            padding: 0 15px; /* Replaces 0% 010% 0% 10% on mobile */
+        }
+
+        .services-main-title {
+            font-size: 46px; /* Sourced from .elementor-4411 .elementor-element.elementor-element-eb50e80 .elementor-heading-title font-size for mobile */
+            text-align: left;
+        }
+
+        .services-grid {
+            flex-direction: column;
+            gap: 50px;
+        }
+
+        .service-card {
+            width: 100%;
+        }
+
+        /* Update sizing properties requested by original mobile CSS */
+        .img-plomb-chauff,
+        .img-deb-serrur {
+            width: 48%;
+        }
+
+        .service-title {
+            font-size: 30px;
+        }
+
+        .service-description {
+            font-size: 17px;
+        }
+    }
+</style>

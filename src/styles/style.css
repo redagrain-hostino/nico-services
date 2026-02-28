@@ -1,0 +1,558 @@
+@charset "UTF-8";
+/*
+Theme Name : Nico Services
+Version: 1.1.0
+Author: DCM
+Author URI: 
+*/
+
+
+@font-face {
+    font-family: 'Renner';
+    src: url(css/fonts/renner_300_light.ttf);
+    font-weight: 300;
+}
+@font-face {
+    font-family: 'Renner';
+    src: url(css/fonts/renner_400_book.ttf);
+    font-weight: 400;
+}
+@font-face {
+    font-family: 'Renner';
+    src: url(css/fonts/renner_500_medium.ttf);
+    font-weight: 500;
+}
+
+body, html{
+    font-family: 'Renner', sans-serif !important;
+    line-height: 2;
+    color: #000000;
+    font-weight: 400;
+    font-size: 16px;
+    text-align: justify;
+}
+
+p{
+    white-space: pre-line;
+}
+
+.m-top-menu{
+    margin-top: 85px;
+}
+
+.nico_services_page_header{
+    background-color: #005c9c;
+    height: 250px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.nico_services_page_header h1{
+    color: #fff;
+    font-size: 32px;
+}
+.nico_services_page_header.marque{
+    height: unset;
+}
+
+header{
+    background-color: #f8f8f6;
+}
+
+header a.btn{
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    padding: 2px 60px;
+    border-radius: 0;
+    font-size: 12px;
+}
+
+.primary,
+.btn.primary{
+    background-color: #005c9c;
+}
+.secondary,
+.btn.secondary{
+    background-color: #b9242a;
+}
+
+.nico_services_top_header_menu{
+    list-style-type: none;
+    list-style: none;
+    margin: 0;
+}
+
+.navbar{
+    background-color: #ffffff;
+}
+
+.navbar-brand img{
+    width: 280px;
+}
+
+
+.navbar-light .navbar-nav .nav-link {
+    padding: 0px 9px;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #000000;
+}
+
+.navbar-light .navbar-nav .nav-link:focus, .navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .active>.nav-link, .navbar-light .navbar-nav .nav-link.active, .navbar-light .navbar-nav .nav-link.show, .navbar-light .navbar-nav .show>.nav-link {
+    color: #005c9c !important;
+}
+
+
+.nico_services_slider .carousel{
+    height: 600px;
+    max-height: 600px;
+    width: 100%;
+}
+.nico_services_slider  .carousel-inner {
+    max-height: 600px;
+}
+.nico_services_slider div.image{
+    width: 100%;
+    height: 600px;
+    max-height: 600px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+.nico_services_slider div.image:before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.nico_services_slider .container-fluid{
+    position: absolute;
+    bottom: 60px;
+}
+
+.carousel-control-next, .carousel-control-prev {
+    background-color: #b9242a;
+    opacity: 1 !important;
+    width: 45px !important;
+    height: 45px;
+    cursor: pointer;
+    transition: .3s;
+}
+.carousel-control-next:hover, .carousel-control-prev:hover{
+    background-color:  #025b9c;
+}
+.carousel-control-next{ right: 1rem;}
+.carousel-control-prev{ right: 54px ; left: unset !important;}
+
+.nico_services_about_us p{
+    font-weight: 300;
+}
+.nico_services_about_us .our_values{
+    background-color: #b9242a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 2rem .6rem;
+}
+
+.nico_services_about_us .our_values p{
+    color: #fff;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.nico_services_our_services img{
+    width: 70px;
+}
+.nico_services_our_services hr{
+    height: 4px;
+    width: 28px;
+    background-color: #b9242a;
+    margin: 20px auto;
+}
+.nico_services_our_services h5{
+    text-transform: uppercase;
+    font-size: 17px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+.nico_services_our_services p{
+    
+}
+.nico_services_our_services a{
+    color: #fff;
+    border-radius: 0;
+    position: absolute;
+    bottom: -30px;
+    left: 0;
+    right: 0;
+    margin: auto;
+    width: 80%;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+.nico_services_our_services a:hover{
+    text-decoration: none;
+    color: #fff;
+    background-color: #b9242a;
+}
+
+.nico_services_counter{
+    background-color: #f1f1f1;
+}
+
+.nico_services_counter img{
+    height: 55px;
+    width: auto;
+}
+.nico_services_counter h5{
+    font-size: 30px;
+    margin-bottom: 0;
+    line-height: 1;
+    color: #025b9c;
+}
+.nico_services_counter p{
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+.nico_services_contact_us h3{
+    color: #fff;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 40px;
+    letter-spacing: 2px;
+}
+.nico_services_contact_us p{
+    color: #fff;
+}
+.nico_services_contact_us a.btn{
+    color: #fff;
+    border-radius: 0;
+    padding: 7px 39px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+.nico_services_contact_us div{
+    background-position: center;
+    background-size: 131px;
+    background-repeat: no-repeat;
+}
+
+.nico_services_contact_us div.hasBefore::before{
+    content: '';
+    border-right: 0 solid transparent;
+    border-left: 58px solid transparent;
+    border-bottom: 258px solid #025b9c;
+    left: -58px;
+    top: 0;
+    position: absolute;
+}
+
+footer img.nico_services_footer_logo{
+    width: 240px;
+}
+
+footer ul li.list-inline-item:not(:last-child){
+    margin-right: 0;
+}
+footer ul li a{
+    color: #ffffff;
+    background-color: #b9242a;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 21px;
+    transition: .3s;
+}
+
+footer ul li a:hover{
+    background-color: #025b9c;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+footer .copyright img{
+    width: 32px;
+    margin-right: 7px;
+}
+footer .copyright p a,footer .copyright p a:hover{
+    color: #fff;
+    text-decoration: none;
+}
+
+.nico_services_modal .modal-header{
+    background-color: #025b9c;
+}
+
+.nico_services_modal .modal-header h5{
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.nico_services_modal .form-control{
+    border-radius: 0;
+    font-size: 14px;
+}
+
+.nico_services_modal textarea .form-control{
+    resize: none;
+    height: 150px;
+}
+
+.nico_services_modal .form-control:focus{
+    box-shadow: none;
+    border-color: #005c9c;
+}
+
+.nico_services_modal form input[type=submit]{
+    background-color: #005c9c;
+    height: 36px;
+    color: #fff;
+    width: 170px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-radius: 0;
+    transition: .3s;
+}
+.nico_services_modal form input[type=submit]:active,.nico_services_modal form input[type=submit]:hover, .nico_services_modal form input[type=submit]:focus{
+    background-color: #b9242a;
+    box-shadow: none;
+    outline: none;
+}
+
+.nico_services_modal .close{
+    opacity: 1;
+    color: #fff;
+    box-shadow: none;
+    transition: .3s;
+}
+.nico_services_modal .close:hover{
+    transform: scale(1.4);
+}
+
+.nico_services_modal span.wpcf7-not-valid-tip{
+    color: #b9242a;
+    font-size: 12px;
+}
+div.wpcf7-response-output{
+    margin: 0;
+    margin-top: 10px;
+}
+div.wpcf7-mail-sent-ok,
+div.wpcf7-validation-errors, div.wpcf7-acceptance-missing{
+    border: none;
+    background-color: #b9242a;
+    color: #fff;
+    line-height: 1.3;
+    padding: 10px;
+}
+div.wpcf7-mail-sent-ok{
+    background-color: #398f14;
+}
+
+
+.nico_services_title{
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 30px;
+}
+.nico_services_hr{
+    width: 30px !important;
+}
+
+.nico_services_page p,
+.nico_services_page h2{
+    font-family: 'Renner', sans-serif !important;
+}
+
+.navbar-light .navbar-toggler-icon{
+    background-image: unset !important;
+}
+
+.grecaptcha-badge{
+    display: none;
+}
+
+#cookie-law-info-bar{
+    background-color: #81ba00 !important;
+    color: #fff !important;
+    font-size: 14px;
+}
+
+#cookie-law-info-bar:hover{
+    box-shadow: rgba(0,0,0,.5) 0px 5px 50px !important;
+}
+
+#cookie-law-info-bar span {
+    vertical-align: middle;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#cookie-law-info-bar a{
+    background-color: #fff !important;
+    color: #000 !important;
+    transition: .3s;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+#cookie-law-info-bar a:hover{
+    background-color: #f8f8f6 !important;
+}
+
+
+
+.nico_services_page p{
+    color: #000;
+}
+.nico_services_page h2{
+    font-size: 500;
+    color: #005c9c !important;
+}
+
+.avertissement{
+    background-color: #f1f1f1;
+    border: 1px solid #cccccc;
+    padding: 10px 20px;
+
+}
+
+.nico_services_page ol{
+    font-family: 'Renner', sans-serif !important;
+    font-weight: 400;
+    color: #000;
+}
+
+.nico_services_page ul{
+    list-style: none;
+    font-family: 'Renner', sans-serif !important;
+    font-weight: 400;
+    color: #000;
+}
+
+.nico_services_page ul li::before{
+    content: '-';
+    position: absolute;
+    left: 30px;
+}
+
+.nico_services_page a, .nico_services_page a:hover{
+    color: #000;
+    text-decoration: none;
+}
+.elementor-section.elementor-section-boxed>.elementor-container{
+    max-width: unset !important;
+}
+
+.telephone_footer{
+    background-color: #1c5c9c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* padding: 11px; */
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 49px;
+}
+
+.telephone_footer a,.telephone_footer a:hover {
+    color: #fff;
+    font-size: 21px;
+    text-decoration: none;
+}
+
+
+@media screen and (min-width: 320px) and (max-width: 425px){
+    html, body{
+        font-size: 14px;
+    }
+    .navbar-brand img {
+        width: 180px;
+    }
+    .m-top-menu {
+        margin-top: 64px;
+    }
+    .nico_services_slider div.image,
+    .nico_services_slider .carousel-inner,
+    .nico_services_slider .carousel{
+        height: 168px;
+        max-height: 168px;
+    }
+    .nico_services_title{
+        font-size: 20px;
+    }
+    .nico_services_hr{
+        width: 22px !important;
+    }
+    .nico_services_our_services a{
+        position: unset;
+    }
+    .nico_services_contact_us h3{
+        font-size: 25px;
+    }
+    .nico_services_counter img {
+        height: 37px;
+        width: auto;
+    }
+    .nico_services_counter h5 {
+        font-size: 25px;
+    }
+    .nico_services_counter p{
+        font-size: 11px;
+    }
+    .carousel-control-next, .carousel-control-prev{
+        width: 37px !important;
+        height: 37px;
+    }
+    .carousel-control-next {
+        right: 5px !important;
+    }
+    .carousel-control-prev {
+        right: 48px;
+        
+    }
+    .carousel-control-next-icon, .carousel-control-prev-icon{
+        width: 15px;
+    }
+    .navbar-light .navbar-nav .nav-link{
+        padding: 7px 9px;
+    }
+}
+
+@media screen and (min-width: 992px) and (max-width: 1199px){
+
+   
+
+}
+
+

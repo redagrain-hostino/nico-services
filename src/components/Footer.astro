@@ -1,0 +1,170 @@
+<footer class="site-footer">
+    <div class="footer-container">
+        <!-- Logo and Social Row -->
+        <div class="footer-main">
+            <img
+                src="https://nico-services.be/wp-content/uploads/2022/05/logonico-1.png"
+                alt="Nico Services"
+                class="footer-logo"
+            />
+            <ul class="social-links">
+                <li>
+                    <a
+                        href="https://facebook.com/nicoservicesbe/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Facebook"
+                    >
+                        <svg
+                            viewBox="0 0 320 512"
+                            width="20"
+                            height="20"
+                            aria-hidden="true"
+                            fill="currentColor"
+                        >
+                            <path
+                                d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"
+                            ></path>
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Copyright / Links bottom bar -->
+    <div class="footer-copyright">
+        <div class="copyright-container">
+            <p>
+                <a
+                    href="https://www.hostino.be"
+                    target="_blank"
+                    rel="noopener noreferrer">Hebergement web Belgique</a>
+            </p>
+            <span class="separator">&nbsp;|&nbsp;</span>
+            <p>
+                <a
+                    href="https://nico-services.be/fr/politique-de-confidentialite/"
+                    target="_blank"
+                    rel="noopener noreferrer">Politique de Confidentialité</a>
+            </p>
+        </div>
+    </div>
+</footer>
+
+<style>
+    /* Main wrapper */
+    .site-footer {
+        background-color: #ffffff; /* Typical fallback, rest of page uses white end blocks */
+        padding-top: 40px;
+    }
+
+    .footer-container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 15px;
+    }
+
+    .footer-main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 30px;
+    }
+
+    /* Logo - styles from footer img.nico_services_footer_logo line 271 */
+    .footer-logo {
+        width: 240px;
+        height: auto;
+        margin-bottom: 20px;
+    }
+
+    /* Social Links - styles from footer ul li a line 278 */
+    .social-links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        gap: 15px;
+    }
+
+    .social-links a {
+        color: #ffffff;
+        background-color: #025b9b; /* Red secondary brand color */
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        transition:
+            0.3s background-color ease,
+            0.3s color ease;
+        text-decoration: none;
+    }
+
+    .social-links a:hover {
+        background-color: #025b9c; /* Blue primary brand color */
+    }
+
+    /* Copyright Bar - uses primary color wrapper */
+    .footer-copyright {
+        background-color: #005c9c; /* .primary color block line 73 */
+        padding: 15px 0;
+        text-align: center;
+    }
+
+    .copyright-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 15px;
+    }
+
+    .footer-copyright p {
+        margin: 0;
+    }
+
+    .footer-copyright a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+        transition: opacity 0.3s ease;
+    }
+
+    .footer-copyright a:hover {
+        opacity: 0.8;
+        text-decoration: underline;
+    }
+
+    .separator {
+        color: #fff;
+        margin: 0 10px;
+    }
+
+    /* Mobile adjustments */
+    @media (max-width: 575px) {
+        .site-footer {
+            padding-top: 20px;
+        }
+
+        .footer-logo {
+            margin-bottom: 15px;
+        }
+
+        .copyright-container {
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .separator {
+            display: none;
+        }
+    }
+</style>

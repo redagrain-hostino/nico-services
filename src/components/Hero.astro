@@ -1,0 +1,147 @@
+<div class="hero-wrapper">
+    <!-- Top Availability Bar -->
+    <div class="hero-top-bar">
+        <div class="availability-indicator">
+            <div class="blinking-green"></div>
+            <p>6 techniciens <strong>disponibles</strong> dans votre région</p>
+        </div>
+    </div>
+
+    <!-- Main Hero Image Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">Nico-services®</h1>
+            <p class="hero-description">
+                Des interventions 100% à petit prix partout en Belgique.
+            </p>
+            <a href="tel:+32472808035" class="hero-btn" role="button">
+                0472 808 035
+            </a>
+        </div>
+    </section>
+</div>
+
+<style>
+    .hero-wrapper {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    /* Top Bar */
+    .hero-top-bar {
+        background-color: #0b1d54;
+        padding: 12px 20px;
+        width: 100%;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .availability-indicator {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .availability-indicator p {
+        color: #ffffff;
+        font-size: 14px;
+        font-weight: 300;
+        margin: 0;
+        line-height: 1;
+    }
+
+    .blinking-green {
+        width: 12px;
+        height: 12px;
+        background-color: #2ecc71;
+        border-radius: 50%;
+        animation: blink-green 1.5s infinite ease-in-out;
+    }
+
+    @keyframes blink-green {
+        0%,
+        100% {
+            opacity: 0.3;
+            box-shadow: 0 0 0px #2ecc71;
+        }
+        50% {
+            opacity: 1;
+            box-shadow:
+                0 0 10px #2ecc71,
+                0 0 15px #2ecc71;
+        }
+    }
+
+    /* Hero Section Background & Layout */
+    .hero-section {
+        background-image: url("https://nico-services.be/wp-content/uploads/2023/05/slider-nico-services.jpg");
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+        padding: 0 10% 10% 10%;
+        min-height: 500px;
+        display: flex;
+        align-items: center;
+    }
+
+    /* Heading */
+    .hero-title {
+        color: #061d57;
+        font-size: 65px;
+        font-weight: 900;
+        font-style: normal;
+        margin: 0;
+        line-height: 1.2;
+    }
+
+    /* Text Editor */
+    .hero-description {
+        color: #061d57;
+        font-size: 23px;
+        line-height: 1.8em;
+        margin: 0;
+        margin-bottom: 25px;
+    }
+
+    /* Button */
+    .hero-btn {
+        font-size: 37px;
+        background-color: var(--green, #2ed47d);
+        color: #fff;
+        padding: 10px 30px;
+        border-radius: 5px;
+        text-decoration: none;
+        display: inline-block;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+
+    .hero-btn:hover {
+        background-color: #061d57;
+    }
+
+    /* Mobile Responsiveness */
+    @media (max-width: 767px) {
+        .hero-section {
+            padding: 15% 10% 20% 10%;
+            min-height: auto;
+        }
+
+        .hero-title {
+            font-size: 50px;
+        }
+
+        .hero-description {
+            font-size: 18px;
+            line-height: 1.2em;
+        }
+
+        .hero-btn {
+            font-size: 30px;
+        }
+    }
+</style>
