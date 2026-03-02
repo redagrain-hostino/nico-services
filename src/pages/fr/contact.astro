@@ -1,0 +1,500 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import PageHeader from "../../components/PageHeader.astro";
+import ContactBanner from "../../components/ContactBanner.astro";
+import Counter from "../../components/Counter.astro";
+import StarRating from "../../components/StarRating.astro";
+---
+
+<Layout title="Nico Services - Contact">
+ 
+    <div class="page-container">
+        <div class="page-content-wrapper">
+            <!-- Availability Alert -->
+            <div class="availability-alert">
+                <div class="blinking-dot"></div>
+                <p class="availability-text">
+                    <strong>6 techniciens disponibles</strong> dans votre région
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-section">
+                    <h2 class="section-title-small">Demande d'intervention</h2>
+                    <form class="custom-form" action="#" method="POST">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nom et prénom</label>
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    class="form-control"
+                                />
+                            </div>
+                            <div class="form-group">
+                                <label for="email"
+                                    >Email <span class="text-danger">*</span
+                                    ></label
+                                >
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    class="form-control"
+                                    required
+                                />
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                class="form-control"
+                            />
+                        </div>
+                        <div class="form-group">
+                            <label for="message"
+                                >Votre demande <span class="text-danger">*</span
+                                ></label
+                            >
+                            <textarea
+                                id="message"
+                                name="message"
+                                class="form-control"
+                                rows="5"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Envoyer</button
+                        >
+                    </form>
+                </div>
+
+                <!-- Contact Info & Schedule -->
+                <div class="contact-info-section">
+                    <div class="info-content">
+                        <p class="description-text">
+                            Pour plus d’informations ou pour planifier une
+                            intervention, appelez-nous au <strong
+                                >0472 808 035</strong
+                            > ou remplissez le formulaire ci-contre.
+                        </p>
+
+                        <a href="tel:+32472808035" class="emergency-box mb-4">
+                            <div class="emergency-icon">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"
+                                    ></path>
+                                </svg>
+                            </div>
+                            <div class="emergency-text">
+                                <span class="emergency-number"
+                                    >+32 472 808 035</span
+                                >
+                            </div>
+                        </a>
+
+                        <h3 class="schedule-title mb-3">Disponibilité</h3>
+                        <div class="table-responsive">
+                            <table class="schedule-table">
+                                <thead>
+                                    <tr>
+                                        <th>Jour</th>
+                                        <th>Horaires</th>
+                                        <th>Statut</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Lundi</td>
+                                        <td>24/24</td>
+                                        <td
+                                            ><span class="status-available"
+                                                >Disponible</span
+                                            ></td
+                                        >
+                                    </tr>
+                                    <tr>
+                                        <td>Mardi</td>
+                                        <td>24/24</td>
+                                        <td
+                                            ><span class="status-available"
+                                                >Disponible</span
+                                            ></td
+                                        >
+                                    </tr>
+                                    <tr>
+                                        <td>Mercredi</td>
+                                        <td>24/24</td>
+                                        <td
+                                            ><span class="status-available"
+                                                >Disponible</span
+                                            ></td
+                                        >
+                                    </tr>
+                                    <tr>
+                                        <td>Jeudi</td>
+                                        <td>24/24</td>
+                                        <td
+                                            ><span class="status-available"
+                                                >Disponible</span
+                                            ></td
+                                        >
+                                    </tr>
+                                    <tr>
+                                        <td>Vendredi</td>
+                                        <td>24/24</td>
+                                        <td
+                                            ><span class="status-available"
+                                                >Disponible</span
+                                            ></td
+                                        >
+                                    </tr>
+                                    <tr>
+                                        <td>Samedi</td>
+                                        <td>24/24</td>
+                                        <td
+                                            ><span class="status-available"
+                                                >Disponible</span
+                                            ></td
+                                        >
+                                    </tr>
+                                    <tr>
+                                        <td>Dimanche</td>
+                                        <td>24/24</td>
+                                        <td
+                                            ><span class="status-available"
+                                                >Disponible</span
+                                            ></td
+                                        >
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="mt-5 text-center">
+        <StarRating score={5} votes={10} />
+    </div>
+    <Counter />
+    <ContactBanner />
+</Layout>
+
+<style>
+    /* Global Container Styles */
+    .page-container {
+        width: 100%;
+        padding: 4rem 1.5rem;
+        box-sizing: border-box;
+    }
+
+    .page-content-wrapper {
+        max-width: 1140px;
+        margin: 0 auto;
+        color: #061d57;
+        font-family: "Renner", sans-serif;
+    }
+
+    /* Utilities */
+    .mb-3 {
+        margin-bottom: 1rem;
+    }
+    .mb-4 {
+        margin-bottom: 1.5rem;
+    }
+    .mb-5 {
+        margin-bottom: 3rem;
+    }
+    .text-danger {
+        color: #dc3545;
+    }
+
+    /* Titles */
+    .section-title-small {
+        color: #061d57;
+        font-size: 3rem;
+        font-weight: 800;
+        margin: 0 0 20px 0px;
+    }
+
+    .schedule-title {
+        color: #061d57;
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin-top: 1rem;
+    }
+
+    /* Availability Alert */
+    .availability-alert {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        background: #f8f9fa;
+        padding: 1rem 2rem;
+        border-radius: 50px;
+        margin: 0 auto 3rem auto;
+        width: fit-content;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        border: 1px solid #eee;
+    }
+
+    .blinking-dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background-color: #2ed47d;
+        animation: blink-green 1.5s ease infinite;
+    }
+
+    .availability-text {
+        margin: 0;
+        font-size: 1.1rem;
+        color: #444;
+    }
+
+    .availability-text strong {
+        color: #061d57;
+    }
+
+    @keyframes blink-green {
+        0%,
+        100% {
+            opacity: 1;
+            box-shadow: 0 0 0 0 rgba(46, 212, 125, 0.4);
+        }
+        50% {
+            opacity: 0.5;
+            box-shadow: 0 0 0 10px rgba(46, 212, 125, 0);
+        }
+    }
+
+    /* Grid Layout */
+    .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 4rem;
+    }
+
+    @media (min-width: 992px) {
+        .contact-grid {
+            grid-template-columns: 1.2fr 1fr;
+        }
+    }
+
+    /* Form Styles */
+    .contact-form-section {
+        background: #fff;
+        padding: 5em 3rem;
+        border-radius: 20px;
+         border: 1px solid #f0f0f0;
+        margin: auto;
+    }
+
+    .custom-form {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+    }
+
+    .form-group label {
+        display: block;
+        font-weight: 500;
+        margin-bottom: 0.5rem;
+        color: #555;
+    }
+
+    .form-control {
+        width: 100%;
+        padding: 0.8rem 1rem;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        background: #fdfdfd;
+        font-family: inherit;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        box-sizing: border-box;
+    }
+
+    .form-control:focus {
+        outline: none;
+        border-color: #0076c8;
+        box-shadow: 0 0 0 3px rgba(0, 118, 200, 0.1);
+        background: #fff;
+    }
+
+    textarea.form-control {
+        resize: vertical;
+    }
+
+    .btn-submit {
+        background: #2ed47d;
+        color: #fff;
+        border: none;
+        padding: 1rem 2rem;
+        font-size: 1.1rem;
+        font-weight: 600;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin-top: 1rem;
+    }
+
+    .btn-submit:hover {
+        background: #061d57;
+        transform: translateY(-2px);
+    }
+
+    /* Contact Info Section */
+    .contact-info-section {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .description-text {
+        font-size: 1.15rem;
+        line-height: 1.7;
+        color: #444;
+        margin: 0 0 1.5em 0;
+    }
+
+    /* Emergency Box */
+    .emergency-box {
+        background: linear-gradient(135deg, #005c9c 0%, #0076c8 100%);
+        padding: 1.2rem 2rem;
+        border-radius: 12px;
+        display: inline-flex;
+        align-items: center;
+        gap: 1.2rem;
+        transition: all 0.3s ease;
+        box-shadow: 0 10px 20px rgba(0, 92, 156, 0.2);
+        text-decoration: none;
+        width: 100%;
+        justify-content: center;
+        box-sizing: border-box;
+    }
+
+    .emergency-box:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 15px 25px rgba(0, 92, 156, 0.3);
+    }
+
+    .emergency-icon {
+        background: rgba(255, 255, 255, 0.2);
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: pulse-sm 2s infinite;
+    }
+
+    .emergency-icon svg {
+        width: 24px;
+        height: 24px;
+        fill: #fff;
+    }
+
+    .emergency-text {
+        color: #fff;
+    }
+
+    .emergency-number {
+        font-size: 1.6rem;
+        font-weight: 900;
+        display: block;
+        line-height: 1;
+    }
+
+    @keyframes pulse-sm {
+        0% {
+            transform: scale(1);
+            box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.4);
+        }
+        70% {
+            transform: scale(1.1);
+            box-shadow: 0 0 0 10px rgba(255, 255, 255, 0);
+        }
+        100% {
+            transform: scale(1);
+            box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+        }
+    }
+
+    /* Schedule Table */
+    .table-responsive {
+        overflow-x: auto;
+    }
+
+    .schedule-table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0;
+        background: #fff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        border: 1px solid #eee;
+    }
+
+    .schedule-table th,
+    .schedule-table td {
+        padding: 1rem;
+        text-align: left;
+        border-bottom: 1px solid #eee;
+    }
+
+    .schedule-table th {
+        background: #f8f9fa;
+        color: #061d57;
+        font-weight: 700;
+    }
+
+    .schedule-table tr:last-child td {
+        border-bottom: none;
+    }
+
+    .status-available {
+        display: inline-block;
+        background: #e6f9ed;
+        color: #2ed47d;
+        padding: 0.3rem 0.8rem;
+        border-radius: 20px;
+        font-size: 0.9rem;
+        font-weight: 600;
+    }
+
+    /* Mobile Adjustments */
+    @media (max-width: 768px) {
+        .form-row {
+            grid-template-columns: 1fr;
+        }
+
+        .contact-form-section {
+            padding: 2rem 1.5rem;
+        }
+
+        .availability-alert {
+            flex-direction: column;
+            text-align: center;
+            gap: 8px;
+        }
+    }
+</style>

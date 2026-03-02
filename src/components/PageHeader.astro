@@ -1,0 +1,63 @@
+---
+interface Props {
+    title: string;
+    bgImage?: string;
+}
+
+const { title, bgImage = "" } = Astro.props;
+
+// Only render background-image inline style if bgImage is provided
+const inlineStyle = bgImage ? `background-image: url('${bgImage}')` : undefined;
+---
+
+<section class="page-header m-top-menu" style={inlineStyle}>
+    <div class="header-container">
+        <h1 class="page-title">{title}</h1>
+    </div>
+</section>
+
+<style>
+    .page-header {
+        background-color: #071c57; /* Primary brand blue */
+        height: 250px;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+    }
+
+    /* Match original .m-top-menu desktop spacing */
+    .m-top-menu {
+     }
+
+    .header-container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .page-title {
+        color: #fff;
+        font-size: 32px;
+        margin: 0;
+        font-weight: 700;
+        text-transform: uppercase;
+    }
+
+    /* Match typical mobile header spacing offset */
+    @media (max-width: 767px) {
+        .m-top-menu {
+        }
+        .page-title {
+            font-size: 26px; /* Slightly scaled down on mobile */
+        }
+        .page-header {
+            height: 180px;
+        }
+    }
+</style>

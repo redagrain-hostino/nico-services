@@ -1,0 +1,545 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import PageHeader from "../../components/PageHeader.astro";
+import StarRating from "../../components/StarRating.astro";
+import ContactBanner from "../../components/ContactBanner.astro";
+import Counter from "../../components/Counter.astro";
+import Services from "../../components/Services.astro";
+---
+
+<Layout title="Nico Services - Fuite Gaz">
+    <PageHeader title="Fuite Gaz" />
+
+    <div class="page-container">
+        <div class="page-content-wrapper">
+            <!-- Intro & Image Section -->
+            <section class="content-section text-center section-spacing">
+                <h2 class="section-title">FUITE DE GAZ ?</h2>
+                <h5 class="subtitle text-muted mb-4">
+                    Intervention en urgence 24h/24 et 7j/7 partout en Belgique.
+                </h5>
+
+                <a href="tel:+32472808035" class="emergency-box mt-4">
+                    <div class="emergency-icon">
+                        <svg
+                            viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"
+                            ></path>
+                        </svg>
+                    </div>
+                    <div class="emergency-text">
+                        <span class="emergency-label">Numéro d'urgence</span>
+                        <span class="emergency-number">+32 472 808 035</span>
+                    </div>
+                </a>
+
+                <div class="intro-description mt-5" style="text-align: left;">
+                    <p>
+                        Une odeur de gaz ? Ne prenez aucun risque. Nico Services
+                        intervient immédiatement pour détecter et réparer toute
+                        fuite de gaz, garantissant votre sécurité et celle de
+                        vos proches.
+                    </p>
+                    <p>
+                        <strong>Conseils de sécurité :</strong> En cas d'odeur de
+                        gaz, n'allumez aucune lumière, ouvrez les fenêtres, sortez
+                        du bâtiment et contactez-nous immédiatement.
+                    </p>
+                </div>
+
+                <div class="gallery-grid-beside mt-5">
+                    <img
+                        src="https://nico-services.be/wp-content/uploads/2020/05/gaz-1.jpg"
+                        alt="Fuite de gaz"
+                        class="styled-img"
+                    />
+                    <img
+                        src="https://nico-services.be/wp-content/uploads/2020/05/detecteur-gaz.jpg"
+                        alt="Détection gaz"
+                        class="styled-img"
+                    />
+                </div>
+            </section>
+
+            <!-- Causes Section -->
+            <section class="content-section section-spacing">
+                <div class="two-columns">
+                    <div class="image-container">
+                        <img
+                            src="https://nico-services.be/wp-content/uploads/2020/05/561-min-1024x683.jpg"
+                            class="styled-img"
+                            alt="Fuite Gaz Detection"
+                        />
+                    </div>
+                    <div class="content-text">
+                        <h2 class="section-title-small">
+                            Causes des fuites de gaz
+                        </h2>
+                        <p>
+                            Les fuites de gaz sont souvent dues à une corrosion
+                            des tuyaux des conduits de l’installation. La
+                            corrosion reste minime, perçant à peine un trou dans
+                            la tuyauterie de la taille d’une aiguille à coudre.
+                            Cela suffit pour créer une véritable fuite qui peut
+                            devenir dangereuse.
+                        </p>
+                        <p>
+                            Un tuyau en cuivre a une durée de vie de +- 25 ans.
+                            Il est facile de découvrir l’état de sa tuyauterie…
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Detection Section -->
+            <section class="content-section section-spacing">
+                <h2 class="section-title">Détecter une fuite de gaz</h2>
+                <div class="info-grid">
+                    <p>
+                        Le gaz naturel n’a normalement pas d’odeur. Un produit
+                        caractéristique est rajouté afin d’odoriser le gaz.
+                        Celui-ci dégage un fort parfum soufré. Lorsque l’air
+                        contient 1% de ce gaz, vous ne manquerez pas de
+                        remarquer sa présence.
+                    </p>
+                    <p>
+                        Entre 5 et 15% de gaz présent dans l’air, vous risquez
+                        une explosion ou un incendie. Au-delà de 25%, il devient
+                        asphyxiant par privation d’oxygène.
+                    </p>
+                </div>
+                <div class="alert-warning-box mt-4">
+                    <p class="mb-0">
+                        <strong
+                            >Une installation saine doit être inodore, lorsque
+                            vous sentez une légère odeur de soufre, pas de
+                            panique, mais il y a une fuite !</strong
+                        >
+                    </p>
+                </div>
+            </section>
+
+            <!-- Emergency Procedures -->
+            <section class="content-section section-spacing">
+                <h2 class="section-title">
+                    Que faire pendant une fuite de gaz ?
+                </h2>
+                <div class="procedure-list">
+                    <div class="procedure-item">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <strong
+                                >Aérer votre lieu, maison, entreprise, …</strong
+                            >
+                            <p>
+                                Coupez l’arrivée de gaz et ouvrez les portes et
+                                fenêtres en grand.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="procedure-item">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <strong
+                                >N’utilisez plus aucun appareil électrique.</strong
+                            >
+                            <p>
+                                Ni téléphone, appareil ménagé, interrupteur,
+                                lampe, … Cela peut provoquer une étincelle
+                                microscopique et entrainer une explosion.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="procedure-item">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <strong>Se mettre hors de danger</strong>
+                            <p>Mettez-vous à l’abri le plus vite possible.</p>
+                        </div>
+                    </div>
+                    <div class="procedure-item">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <strong>Appelez les numéros d’urgences.</strong>
+                            <p>
+                                Appelez-nous au <a href="tel:+32472808035"
+                                    >+32 472 808 035</a
+                                >, nous interviendrons dans les plus brefs
+                                délais. En cas d’incendie appelez les pompiers
+                                (le 18).
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Prevention Section -->
+            <section class="content-section section-spacing">
+                <h2 class="section-title">Comment éviter une fuite de gaz ?</h2>
+                <p>
+                    N’hésitez pas à faire diagnostiquer votre installation,
+                    surtout si celle-ci est âgée. Nico Services contrôle les
+                    points clefs de vos installations avec son diagnostic
+                    approfondi.
+                </p>
+                <div class="diagnosis-features mt-4">
+                    <strong>Tout est vérifié :</strong>
+                    <ul class="bullet-list mt-2">
+                        <li>Tuyauterie</li>
+                        <li>Ventilation</li>
+                        <li>Etanchéité</li>
+                        <li>Bonne marche des appareils</li>
+                        <li>Evacuation des gaz à combustion</li>
+                    </ul>
+                </div>
+            </section>
+            <div class="mt-5 text-center">
+                <StarRating score={5} votes={38} />
+            </div>
+        </div>
+    </div>
+
+    <Counter />
+    <ContactBanner />
+</Layout>
+
+<style>
+    /* Global Container Styles */
+    .page-container {
+        width: 100%;
+        padding: 4rem 1.5rem;
+        box-sizing: border-box;
+    }
+
+    .page-content-wrapper {
+        max-width: 1140px;
+        margin: 0 auto;
+        color: #061d57;
+        font-family: "Renner", sans-serif;
+    }
+
+    /* Spacing & Utilities */
+    .section-spacing {
+        margin-bottom: 5rem;
+    }
+
+    /* Intro & Gallery Layout */
+    .two-columns-with-gallery {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        align-items: center;
+    }
+
+    .gallery-grid-beside {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+
+    @media (min-width: 992px) {
+        .two-columns-with-gallery {
+            grid-template-columns: 1fr 1.2fr;
+        }
+    }
+
+    .intro-description p {
+        font-size: 1.15rem;
+        line-height: 1.8;
+        font-weight: 300;
+        margin-bottom: 1.5rem;
+        color: #444;
+    }
+
+    .styled-img {
+        width: 100%;
+        height: auto;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+    }
+
+    .styled-img:hover {
+        transform: scale(1.02);
+    }
+
+    .mb-3 {
+        margin-bottom: 1rem;
+    }
+    .mb-4 {
+        margin-bottom: 1.5rem;
+    }
+    .mb-0 {
+        margin-bottom: 0;
+    }
+    .mt-4 {
+        margin-top: 1.5rem;
+    }
+    .mt-5 {
+        margin-top: 3rem;
+    }
+
+    .text-center {
+        text-align: center;
+    }
+    .font-bold {
+        font-weight: 700;
+    }
+    .text-muted {
+        color: #6c757d;
+    }
+    .text-danger {
+        color: #dc3545;
+    }
+
+    /* Titles */
+    .section-title {
+        color: #061d57;
+        font-size: 2.2rem;
+        font-weight: 900;
+        margin-bottom: 2rem;
+        text-transform: uppercase;
+        line-height: 1.2;
+    }
+
+    .section-title-small {
+        color: #061d57;
+        font-size: 1.8rem;
+        font-weight: 700;
+        margin-bottom: 1.2rem;
+    }
+
+    .subtitle {
+        font-style: italic;
+        font-weight: 300;
+        font-size: 1.2rem;
+        line-height: 1.6;
+    }
+
+    /* Emergency Box - Modernized Premium CTA */
+    .emergency-box {
+        background: linear-gradient(135deg, #005c9c 0%, #0076c8 100%);
+        padding: 1.5rem 3rem;
+        border-radius: 50px;
+        display: inline-flex;
+        align-items: center;
+        gap: 1.5rem;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        box-shadow: 0 10px 25px rgba(0, 92, 156, 0.3);
+        border: 2px solid rgba(255, 255, 255, 0.1);
+        text-decoration: none;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .emergency-box::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+            120deg,
+            transparent,
+            rgba(255, 255, 255, 0.2),
+            transparent
+        );
+        transition: all 0.6s;
+    }
+
+    .emergency-box:hover {
+        transform: translateY(-5px) scale(1.03);
+        box-shadow: 0 15px 35px rgba(0, 92, 156, 0.4);
+        background: linear-gradient(135deg, #0076c8 0%, #005c9c 100%);
+    }
+
+    .emergency-box:hover::before {
+        left: 100%;
+    }
+
+    .emergency-icon {
+        background: rgba(255, 255, 255, 0.2);
+        width: 54px;
+        height: 54px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: pulse 2s infinite;
+        flex-shrink: 0;
+    }
+
+    .emergency-icon svg {
+        width: 28px;
+        height: 28px;
+        fill: #fff;
+    }
+
+    .emergency-text {
+        color: #fff;
+        text-align: left;
+    }
+
+    .emergency-label {
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-weight: 500;
+        opacity: 0.9;
+        display: block;
+        margin-bottom: -4px;
+    }
+
+    .emergency-number {
+        font-size: 1.8rem;
+        font-weight: 900;
+        display: block;
+        line-height: 1.2;
+    }
+
+    @keyframes pulse {
+        0% {
+            transform: scale(1);
+            box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.4);
+        }
+        70% {
+            transform: scale(1.1);
+            box-shadow: 0 0 0 12px rgba(255, 255, 255, 0);
+        }
+        100% {
+            transform: scale(1);
+            box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+        }
+    }
+
+    @media (max-width: 576px) {
+        .emergency-box {
+            padding: 1rem 1.5rem;
+            width: 100%;
+            border-radius: 12px;
+            justify-content: center;
+            gap: 1rem;
+        }
+        .emergency-number {
+            font-size: 1.4rem;
+        }
+        .emergency-icon {
+            width: 44px;
+            height: 44px;
+        }
+        .emergency-icon svg {
+            width: 22px;
+            height: 22px;
+        }
+    }
+
+    /* Grid Layouts */
+    .two-columns {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        align-items: center;
+    }
+
+    .info-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+        .two-columns {
+            grid-template-columns: 1fr 1.2fr;
+        }
+    }
+
+    /* Content Styling */
+    .content-section p {
+        font-size: 18px;
+        line-height: 1.8;
+        font-weight: 300;
+        margin-bottom: 1.5rem;
+        text-align: justify;
+    }
+
+    /* Procedure List */
+    .procedure-list {
+        display: grid;
+        gap: 2rem;
+        margin-top: 2rem;
+    }
+
+    .procedure-item {
+        display: flex;
+        gap: 1.5rem;
+        background: #f8f9fa;
+        padding: 1.5rem;
+        border-radius: 8px;
+        border-left: 4px solid #061d57;
+    }
+
+    .step-number {
+        background: #061d57;
+        color: #fff;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 900;
+        flex-shrink: 0;
+    }
+
+    .step-content strong {
+        display: block;
+        font-size: 1.1rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .step-content p {
+        margin-bottom: 0;
+        text-align: left;
+    }
+
+    /* Warning Box */
+    .alert-warning-box {
+        background-color: #fff3cd;
+        border-left: 5px solid #ffc107;
+        padding: 1.5rem;
+        border-radius: 4px;
+        color: #856404;
+    }
+
+    /* Bullet List */
+    .bullet-list {
+        list-style-type: none;
+        padding-left: 1.5rem;
+    }
+
+    .bullet-list li {
+        margin-bottom: 0.8rem;
+        position: relative;
+        font-size: 18px;
+        font-weight: 300;
+    }
+
+    .bullet-list li::before {
+        content: "✔";
+        position: absolute;
+        left: -1.5rem;
+        color: #28a745;
+    }
+
+    /* Images */
+    .styled-img {
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    }
+</style>

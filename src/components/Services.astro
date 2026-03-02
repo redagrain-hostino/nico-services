@@ -8,7 +8,7 @@ const services = [
             "https://nico-services.be/wp-content/uploads/2020/05/CHAUFFAGE.png",
         imageSrcset:
             "https://nico-services.be/wp-content/uploads/2020/05/CHAUFFAGE.png 469w, https://nico-services.be/wp-content/uploads/2020/05/CHAUFFAGE-300x300.png 300w, https://nico-services.be/wp-content/uploads/2020/05/CHAUFFAGE-150x150.png 150w",
-        href: "https://nico-services.be/fr/chauffage/",
+        href: "/fr/chauffage/",
         imgSizeClass: "img-plomb-chauff",
     },
     {
@@ -19,7 +19,7 @@ const services = [
             "https://nico-services.be/wp-content/uploads/2020/05/PLOMBERIE.png",
         imageSrcset:
             "https://nico-services.be/wp-content/uploads/2020/05/PLOMBERIE.png 469w, https://nico-services.be/wp-content/uploads/2020/05/PLOMBERIE-300x300.png 300w, https://nico-services.be/wp-content/uploads/2020/05/PLOMBERIE-150x150.png 150w",
-        href: "https://nico-services.be/fr/plomberie/",
+        href: "/fr/plomberie/",
         imgSizeClass: "img-plomb-chauff",
     },
     {
@@ -29,7 +29,7 @@ const services = [
         imageSrc: "https://nico-services.be/wp-content/uploads/2020/05/gaz.png",
         imageSrcset:
             "https://nico-services.be/wp-content/uploads/2020/05/gaz.png 469w, https://nico-services.be/wp-content/uploads/2020/05/gaz-300x300.png 300w, https://nico-services.be/wp-content/uploads/2020/05/gaz-150x150.png 150w",
-        href: "https://nico-services.be/index.php/fr/fuite-gaz/",
+        href: "/fr/fuite-gaz/",
         imgSizeClass: "img-plomb-chauff",
     },
     {
@@ -40,7 +40,7 @@ const services = [
             "https://nico-services.be/wp-content/uploads/2020/05/debouchage.png",
         imageSrcset:
             "https://nico-services.be/wp-content/uploads/2020/05/debouchage.png 469w, https://nico-services.be/wp-content/uploads/2020/05/debouchage-300x300.png 300w, https://nico-services.be/wp-content/uploads/2020/05/debouchage-150x150.png 150w",
-        href: "https://nico-services.be/index.php/fr/debouchage/",
+        href: "/fr/debouchage/",
         imgSizeClass: "img-deb-serrur",
     },
     {
@@ -51,7 +51,7 @@ const services = [
             "https://nico-services.be/wp-content/uploads/2020/05/SERRURERIE-2.png",
         imageSrcset:
             "https://nico-services.be/wp-content/uploads/2020/05/SERRURERIE-2.png 469w, https://nico-services.be/wp-content/uploads/2020/05/SERRURERIE-2-300x300.png 300w, https://nico-services.be/wp-content/uploads/2020/05/SERRURERIE-2-150x150.png 150w",
-        href: "https://nico-services.be/index.php/fr/serrurerie/",
+        href: "/fr/serrurerie/",
         imgSizeClass: "img-deb-serrur",
     },
 ];
@@ -64,44 +64,15 @@ const services = [
             <h2 class="services-main-title">Nos services</h2>
         </div>
 
-        <!-- First Row: Chauffage, Plomberie, Fuite gaz -->
-        <div class="services-grid services-grid-3">
+        <!-- Unified Services Grid -->
+        <div class="services-grid">
             {
-                services.slice(0, 3).map((service) => (
+                services.map((service) => (
                     <div class="service-card">
                         <div class="service-image-wrapper">
                             <img
                                 src={service.imageSrc}
                                 alt={service.title + " by Nico Services"}
-                                class={`service-image ${service.imgSizeClass}`}
-                                srcset={service.imageSrcset}
-                                sizes="(max-width: 469px) 100vw, 469px"
-                                width="469"
-                                height="469"
-                            />
-                        </div>
-                        <h3 class="service-title">{service.title}</h3>
-                        <div class="service-description">
-                            <p>{service.description}</p>
-                        </div>
-                        <a href={service.href} class="service-btn">
-                            Découvrir
-                        </a>
-                    </div>
-                ))
-            }
-        </div>
-        <!-- Spacer to separate the groups just like Elementor layout did visually -->
-
-        <!-- Second Row: Débouchage, Serrurerie -->
-        <div class="services-grid services-grid-2">
-            {
-                services.slice(3, 5).map((service) => (
-                    <div class="service-card">
-                        <div class="service-image-wrapper">
-                            <img
-                                src={service.imageSrc}
-                                alt={service.title + " Belgique Nico"}
                                 class={`service-image ${service.imgSizeClass}`}
                                 srcset={service.imageSrcset}
                                 sizes="(max-width: 469px) 100vw, 469px"
@@ -147,33 +118,22 @@ const services = [
         text-align: center;
     }
 
-    /* Grid Layouts to mimic nested Elementor columns */
+    /* Grid Layouts for fluid responsiveness */
     .services-grid {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 40px;
-        justify-content: center;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 60px 40px;
+        width: 100%;
     }
 
-    /* Top Row has 3 items (33% each) */
-    .services-grid-3 .service-card {
-        flex: 1 1 calc(33.333% - 40px);
-        min-width: 280px;
-    }
-
-    /* Bottom Row has 2 items (50% each) */
-    .services-grid-2 .service-card {
-        flex: 1 1 calc(50% - 40px);
-        min-width: 280px;
-        max-width: 500px; /* To prevent them from becoming awkwardly wide */
-    }
-
+    /* Individual Card styling */
     /* Individual Card styling */
     .service-card {
         display: flex;
         flex-direction: column;
         align-items: flex-start;
         text-align: left;
+        width: 100%;
     }
 
     /* Images */
@@ -197,7 +157,7 @@ const services = [
         display: block;
     }
 
-    /* Service Titles (c179e8e, 1e28c14, 3528751, 8052f7f, 7676a81) */
+    /* Service Titles */
     .service-title {
         color: #061d57;
         font-size: 24px;
@@ -207,7 +167,7 @@ const services = [
         margin-bottom: 15px;
     }
 
-    /* Text Description (35bcf89, 0b97945, d05ccf3, 7c3ffc2, 0fd4728) */
+    /* Text Description */
     .service-description {
         color: #061d57;
         font-size: 18px;
@@ -221,7 +181,7 @@ const services = [
         margin: 0;
     }
 
-    /* Button (5a1f7f2, 054d195, 6bd1131, 2e82ed1, 8d80a90) */
+    /* Button */
     .service-btn {
         font-size: 18px;
         font-weight: 300;
@@ -239,39 +199,30 @@ const services = [
     }
 
     /* Mobile Responsiveness */
-    @media (max-width: 767px) {
+    @media (max-width: 991px) {
         .services-section {
             margin-top: 60px;
-            margin-bottom: 0px;
-            padding: 0 15px; /* Replaces 0% 010% 0% 10% on mobile */
+            margin-bottom: 60px;
+            padding: 0 20px;
         }
 
         .services-main-title {
-            font-size: 46px; /* Sourced from .elementor-4411 .elementor-element.elementor-element-eb50e80 .elementor-heading-title font-size for mobile */
-            text-align: left;
+            font-size: 42px;
+            text-align: center;
         }
 
         .services-grid {
-            flex-direction: column;
-            gap: 50px;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
         }
 
-        .service-card {
-            width: 100%;
-        }
-
-        /* Update sizing properties requested by original mobile CSS */
         .img-plomb-chauff,
         .img-deb-serrur {
-            width: 48%;
+            width: 45%;
         }
 
         .service-title {
-            font-size: 30px;
-        }
-
-        .service-description {
-            font-size: 17px;
+            font-size: 28px;
         }
     }
 </style>

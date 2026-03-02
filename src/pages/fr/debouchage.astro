@@ -1,0 +1,321 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import PageHeader from "../../components/PageHeader.astro";
+import StarRating from "../../components/StarRating.astro";
+import ContactBanner from "../../components/ContactBanner.astro";
+import Counter from "../../components/Counter.astro";
+import Services from "../../components/Services.astro";
+---
+
+<Layout title="Nico Services - Débouchage">
+    <PageHeader title="Débouchage" />
+
+    <div class="page-container">
+        <div class="page-content-wrapper">
+            <!-- Intro Section -->
+            <section class="content-section text-center section-spacing">
+                <h2 class="section-title">INTERVENTIONS 24h/24 7j/7</h2>
+                <h5 class="subtitle text-muted mb-4">
+                    Nico services est une entreprise belge disposant de
+                    techniciens déboucheurs à travers toute la Belgique.
+                </h5>
+
+                <a href="tel:+32472808035" class="emergency-box mt-4">
+                    <div class="emergency-icon">
+                        <svg
+                            viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"
+                            ></path>
+                        </svg>
+                    </div>
+                    <div class="emergency-text">
+                        <span class="emergency-label">Numéro d'urgence</span>
+                        <span class="emergency-number">+32 472 808 035</span>
+                    </div>
+                </a>
+
+                <div class="intro-description mt-5" style="text-align: left;">
+                    <p>
+                        Nous intervenons pour tous vos travaux de débouchage.
+                        Egout, urinoir, WC, lavabo, sterfput, corniche, évier, …
+                        Nous débouchons vos tuyaux et canalisations et traitons
+                        ceux-ci après intervention afin d’éviter de nouvelles
+                        mauvaises surprises. Appelez Nico Services pour plus
+                        d’informations.
+                    </p>
+                    <p>
+                        Les évacuations d’eau de votre évier ou votre baignoire
+                        s’écoulent lentement ? Un bouchon peut vite causer des
+                        mauvaises odeurs et parfois des ennuis plus prenants
+                        (débordement, infiltrations, inondations, …).
+                    </p>
+                </div>
+            </section>
+
+            <!-- Image & Services List Section -->
+            <section class="content-section section-spacing">
+                <div class="two-columns-with-gallery">
+                    <div class="intro-content">
+                        <h2 class="section-title-small mb-4">
+                            Nous effectuons les services suivants :
+                        </h2>
+                        <ul class="bullet-list">
+                            <li>Curage</li>
+                            <li>Débouchage WC</li>
+                            <li>Débouchage des égouts</li>
+                            <li>Débouchage des lavabos</li>
+                            <li>
+                                Nous intervenons pour tous types de débouchages
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="gallery-side">
+                        <img
+                            src="https://nico-services.be/wp-content/uploads/2020/05/11-1024x682.jpg"
+                            alt="Débouchage"
+                            class="styled-img"
+                        />
+                    </div>
+                </div>
+
+                <div class="intro-description mt-5">
+                    <p>
+                        Notre objectif est vous puissiez retrouver l’usage de
+                        vos sanitaires le plus rapidement possible.
+                    </p>
+                    <p>
+                        Nous utilisons si nécessaire des systèmes de caméra afin
+                        d’identifier l’origine du problème.
+                    </p>
+                    <p>
+                        Nous nettoyons et curons en profondeur vos canalisations
+                        et si besoin, nous remplaçons certains éléments en très
+                        mauvais état. Nous remplaçons et créons également vos
+                        chambres de visite.
+                    </p>
+                    <p>
+                        <strong
+                            >Appelez-nous sans tarder pour plus d’informations.</strong
+                        >
+                    </p>
+                </div>
+            </section>
+
+            <div class="mt-5 text-center">
+                <StarRating score={5} votes={3} />
+            </div>
+        </div>
+    </div>
+
+    <Counter />
+    <ContactBanner />
+</Layout>
+
+<style>
+    /* Global Container Styles */
+    .page-container {
+        width: 100%;
+        padding: 4rem 1.5rem;
+        box-sizing: border-box;
+    }
+
+    .page-content-wrapper {
+        max-width: 1140px;
+        margin: 0 auto;
+        color: #061d57;
+        font-family: "Renner", sans-serif;
+    }
+
+    /* Spacing & Utilities */
+    .section-spacing {
+        margin-bottom: 5rem;
+    }
+
+    /* Intro & Gallery Layout */
+    .two-columns-with-gallery {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        align-items: center;
+    }
+
+    @media (min-width: 992px) {
+        .two-columns-with-gallery {
+            grid-template-columns: 1fr 1fr;
+        }
+    }
+
+    .intro-description p {
+        font-size: 1.15rem;
+        line-height: 1.8;
+        font-weight: 300;
+        margin-bottom: 1.5rem;
+        color: #444;
+    }
+
+    .styled-img {
+        width: 100%;
+        height: auto;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+    }
+
+    .styled-img:hover {
+        transform: scale(1.02);
+    }
+
+    .mb-4 {
+        margin-bottom: 1.5rem;
+    }
+    .mt-4 {
+        margin-top: 1.5rem;
+    }
+    .mt-5 {
+        margin-top: 3rem;
+    }
+
+    .text-center {
+        text-align: center;
+    }
+    .text-muted {
+        color: #6c757d;
+    }
+
+    /* Titles */
+    .section-title {
+        color: #061d57;
+        font-size: 2.5rem;
+        font-weight: 900;
+        margin-bottom: 2rem;
+        text-transform: uppercase;
+        line-height: 1.2;
+    }
+
+    .section-title-small {
+        color: #061d57;
+        font-size: 1.8rem;
+        font-weight: 700;
+        margin-bottom: 1.2rem;
+    }
+
+    .subtitle {
+        font-style: italic;
+        font-weight: 300;
+        font-size: 1.3rem;
+        line-height: 1.6;
+    }
+
+    /* Emergency Box */
+    .emergency-box {
+        background: linear-gradient(135deg, #005c9c 0%, #0076c8 100%);
+        padding: 1.5rem 3rem;
+        border-radius: 50px;
+        display: inline-flex;
+        align-items: center;
+        gap: 1.5rem;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        box-shadow: 0 10px 25px rgba(0, 92, 156, 0.3);
+        border: 2px solid rgba(255, 255, 255, 0.1);
+        text-decoration: none;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .emergency-box:hover {
+        transform: translateY(-5px) scale(1.03);
+        box-shadow: 0 15px 35px rgba(0, 92, 156, 0.4);
+    }
+
+    .emergency-icon {
+        background: rgba(255, 255, 255, 0.2);
+        width: 54px;
+        height: 54px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: pulse 2s infinite;
+    }
+
+    .emergency-icon svg {
+        width: 28px;
+        height: 28px;
+        fill: #fff;
+    }
+
+    .emergency-text {
+        color: #fff;
+        text-align: left;
+    }
+
+    .emergency-label {
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-weight: 500;
+        display: block;
+    }
+
+    .emergency-number {
+        font-size: 1.8rem;
+        font-weight: 900;
+        display: block;
+    }
+
+    @keyframes pulse {
+        0% {
+            transform: scale(1);
+            box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.4);
+        }
+        70% {
+            transform: scale(1.1);
+            box-shadow: 0 0 0 12px rgba(255, 255, 255, 0);
+        }
+        100% {
+            transform: scale(1);
+            box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+        }
+    }
+
+    /* Bullet List */
+    .bullet-list {
+        list-style: none;
+        padding-left: 2rem;
+    }
+
+    .bullet-list li {
+        margin-bottom: 0.8rem;
+        position: relative;
+        font-size: 1.15rem;
+        font-weight: 300;
+        color: #444;
+    }
+
+    .bullet-list li::before {
+        content: "✔";
+        position: absolute;
+        left: -2rem;
+        color: #0076c8;
+        font-weight: 900;
+    }
+
+    @media (max-width: 576px) {
+        .emergency-box {
+            padding: 1rem 1.5rem;
+            width: 100%;
+            border-radius: 12px;
+            justify-content: center;
+            gap: 1rem;
+        }
+        .emergency-number {
+            font-size: 1.4rem;
+        }
+        .section-title {
+            font-size: 1.8rem;
+        }
+    }
+</style>

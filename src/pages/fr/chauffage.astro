@@ -1,0 +1,505 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import PageHeader from "../../components/PageHeader.astro";
+import StarRating from "../../components/StarRating.astro";
+import ContactBanner from "../../components/ContactBanner.astro";
+import Counter from "../../components/Counter.astro";
+import Services from "../../components/Services.astro";
+---
+
+<Layout title="Nico Services - Chauffage">
+    <PageHeader title="Chauffage" />
+
+    <div class="page-container">
+        <div class="page-content-wrapper">
+            <section class="content-section text-center section-spacing">
+                <h2 class="section-title">INTERVENTIONS 24h/24 7j/7</h2>
+                <h5 class="subtitle text-muted mb-4">
+                    Nico services est une entreprise belge disposant de
+                    techniciens chauffagistes à travers toute la Belgique.
+                </h5>
+
+                <a href="tel:+32472808035" class="emergency-box mt-4">
+                    <div class="emergency-icon">
+                        <svg
+                            viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"
+                            ></path>
+                        </svg>
+                    </div>
+                    <div class="emergency-text">
+                        <span class="emergency-label">Numéro d'urgence</span>
+                        <span class="emergency-number">+32 472 808 035</span>
+                    </div>
+                </a>
+
+                <div class="intro-description mt-5" style="text-align: left;">
+                    <p>
+                        Dépannage, réparation, entretien pour chaudières,
+                        boilers, radiateurs, … <br />
+                        Nous intervenons aussi bien pour les chaudières à mazout,
+                        que celles au gaz.<br />
+                        Nos experts ne sont jamais loin de chez vous, toujours prêt
+                        à intervenir.
+                    </p>
+                    <p>
+                        Vous avez une panne d’eau chaude, la pression d’eau
+                        chaude est basse, le radiateur ne chauffe plus très
+                        bien, il fuit ou coule, vous rencontrez un problème avec
+                        l’alimentation en combustible ou avec l’alimentation
+                        électrique, … Nous fixons tous ses petits problèmes du
+                        quotidien.
+                    </p>
+                </div>
+
+                <div class="gallery-grid-beside mt-5">
+                    <img
+                        src="https://nico-services.be/wp-content/uploads/2020/05/2418-1024x683.jpg"
+                        alt="Chauffage"
+                        class="styled-img"
+                    />
+                    <img
+                        src="https://nico-services.be/wp-content/uploads/2020/05/2591-min-1024x683.jpg"
+                        alt="Chauffagiste"
+                        class="styled-img"
+                    />
+                </div>
+            </section>
+
+            <!-- Detailed Content -->
+            <section class="content-section section-spacing">
+                <p>
+                    Une chaudière ne chauffant plus très bien peut vous causer
+                    des ennuis. Lors d’une mauvaise libération du circuit d’air,
+                    le manque de comburant peut conduire à une mauvaise
+                    combustion due à un combustible de mauvaise qualité ou une
+                    mauvaise évacuation des fumées. Une combustion incomplète
+                    peut causer un risque d’explosion et une mauvaise évacuation
+                    de la fumée peut provoquer un danger d’intoxication.
+                </p>
+                <p>
+                    Légalement, vos installations doivent être entretenues
+                    périodiquement. Nico Services entretient les chaudières
+                    murales et au sol ainsi que les convecteurs, poêle à gaz,
+                    feu ouvert ou foyer. Nous vérifions les normes de votre
+                    installation et vous expliquons aussi son fonctionnement.
+                </p>
+            </section>
+
+            <!-- Mazout Section -->
+            <section class="content-section section-spacing">
+                <h2 class="section-title-small">Les chaudières à mazout :</h2>
+                <p>
+                    L’entretien est obligatoire annuellement pour les chaudières
+                    mazout classique, à condensation ou à basse température. Un
+                    bon entretien vous évite beaucoup de soucis, vous fait
+                    consommer moins et rend votre installation plus sûre.
+                </p>
+
+                <div class="info-columns mt-4">
+                    <div class="info-box">
+                        <strong class="text-primary mb-3"
+                            >Lors d’un entretien :</strong
+                        >
+                        <ul class="bullet-list">
+                            <li>Vérification de l’état de la pompe à mazout</li>
+                            <li>Remplacement gicleur</li>
+                            <li>Nettoyage filtre ou remplacement à mazout</li>
+                            <li>Vérification du bon fonctionnement</li>
+                            <li>Nettoyage de la chaudière</li>
+                            <li>Inspection du vase d’expansion</li>
+                            <li>Nettoyage du brûleur et des électrodes</li>
+                            <li>Vérification de la combustion</li>
+                            <li>Nettoyage et contrôle de la cheminée</li>
+                        </ul>
+                    </div>
+                    <div class="info-box">
+                        <strong class="text-primary mb-3"
+                            >Et pour finir :</strong
+                        >
+                        <ul class="bullet-list">
+                            <li>Tests de combustion</li>
+                            <li>Contrôle de la conformité</li>
+                            <li>Performance de la chaudière</li>
+                            <li>Mesure des rendements de combustion</li>
+                            <li>Mesure du taux de CO²</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="alert-info-box mt-4">
+                    <p class="mb-0">
+                        Après l’entretien, nous vous remettons <strong
+                            >l’attestation de contrôle périodique</strong
+                        > répondant à vos obligations légales.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Gaz Section -->
+            <section class="content-section section-spacing">
+                <h2 class="section-title-small">Les chaudières à gaz :</h2>
+                <p>
+                    Une panne de chauffage est vite arrivée. Le plus souvent, il
+                    s’agit du groupe de sécurité ou du vase d’expansion qui se
+                    casse avec l’usure. Vos chaudières au gaz doivent être
+                    entretenues au minimum <strong>tous les 2 ans</strong>.
+                </p>
+
+                <div class="info-columns mt-4">
+                    <div class="info-box">
+                        <strong class="text-primary mb-3"
+                            >Les entretiens du quotidien :</strong
+                        >
+                        <ul class="bullet-list">
+                            <li>Vérification du bon fonctionnement</li>
+                            <li>Nettoyage de la chaudière</li>
+                            <li>Inspection du vase d’expansion</li>
+                            <li>Nettoyage du brûleur</li>
+                            <li>Réglages de la combustion</li>
+                            <li>Nettoyage et contrôle du drain</li>
+                        </ul>
+                    </div>
+                    <div class="info-box">
+                        <strong class="text-primary mb-3">&nbsp;</strong>
+                        <ul class="bullet-list">
+                            <li>Tests de combustion complets</li>
+                            <li>Contrôle de conformité légale</li>
+                            <li>Analyse de performance</li>
+                            <li>Mesure du rendement (CO²)</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Warning and Guarantee -->
+            <section class="content-section section-spacing">
+                <div class="alert-warning-box mb-4">
+                    <p class="mb-0">
+                        <strong>Avertissement :</strong> Un mauvais entretien peut
+                        vous confronter à un réel incident comme une intoxication
+                        au CO². L’entretien augmente la durée de vie de votre chaudière
+                        et vous évite des pannes coûteuses.
+                    </p>
+                </div>
+                <div class="guarantee-box text-center">
+                    <h3 class="text-primary font-bold mb-3">
+                        Nos travaux sont garantis 24 mois
+                    </h3>
+                    <p>
+                        Contactez-nous pour planifier l’entretien. Nous
+                        remettons tout de suite l’attestation pour votre
+                        assurance.
+                    </p>
+                </div>
+            </section>
+            <section class="content-section section-spacing mt-5 text-center">
+                <h2 class="section-title-small mb-4">
+                    Nous intervenons pour toutes les marques suivantes :
+                </h2>
+                <div class="brand-grid">
+                    <a href="/fr/viessmann">Viessmann</a>
+                    <a href="/fr/buderus">Buderus</a>
+                    <a href="/fr/vaillant">Vaillant</a>
+                    <a href="/fr/bulex">Bulex</a>
+                    <a href="/fr/junkers">Junkers</a>
+                    <a href="/fr/atlantic">Atlantic</a>
+                    <a href="/fr/remeha">Remeha</a>
+                    <a href="/fr/ferroli">Ferroli</a>
+                    <a href="/fr/weishaupt">Weishaupt</a>
+                    <a href="/fr/oertli">Oertli</a>
+                    <a href="/fr/riello">Riello</a>
+                    <a href="/fr/chaffoteaux">Chaffoteaux</a>
+                    <a href="/fr/ideal-standard">Ideal Standard</a>
+                    <a href="/fr/ariston">Ariston</a>
+                    <a href="/fr/sime">SIME</a>
+                    <a href="/fr/acv">ACV</a>
+                    <a href="/fr/wolf">Wolf</a>
+                    <a href="/fr/chappee">Chappee</a>
+                    <a href="/fr/radson">Radson</a>
+                    <a href="/fr/elco">Elco</a>
+                </div>
+            </section>
+            <!-- Removed duplicate secondary "Et bien d’autres encore…" section -->
+
+            <div class="mt-5 text-center">
+                <StarRating score={5} votes={51} />
+            </div>
+        </div>
+    </div>
+
+    <Counter />
+    <ContactBanner />
+</Layout>
+
+<style>
+    /* Global Container Styles */
+    .page-container {
+        width: 100%;
+        padding: 4rem 1.5rem;
+        box-sizing: border-box;
+    }
+
+    .page-content-wrapper {
+        max-width: 1140px;
+        margin: 0 auto;
+        color: #061d57;
+        font-family: "Renner", sans-serif;
+    }
+
+    /* Spacing & Utilities */
+    .section-spacing {
+        margin-bottom: 5rem;
+    }
+
+    .mb-3 {
+        margin-bottom: 1rem;
+    }
+    .mb-4 {
+        margin-bottom: 1.5rem;
+    }
+    .mt-4 {
+        margin-top: 1.5rem;
+    }
+    .mt-5 {
+        margin-top: 3rem;
+    }
+
+    .text-center {
+        text-align: center;
+    }
+    .text-muted {
+        color: #6c757d;
+    }
+    .text-primary {
+        color: #0076c8;
+    }
+    .text-danger {
+        color: #dc3545;
+    }
+    .font-bold {
+        font-weight: 700;
+    }
+
+    /* Titles */
+    .section-title {
+        color: #061d57;
+        font-size: 2.5rem;
+        font-weight: 900;
+        margin-bottom: 2rem;
+        text-transform: uppercase;
+        line-height: 1.2;
+    }
+
+    .section-title-small {
+        color: #061d57;
+        font-size: 1.8rem;
+        font-weight: 700;
+        margin-bottom: 1.2rem;
+    }
+
+    .subtitle {
+        font-style: italic;
+        font-weight: 300;
+        font-size: 1.3rem;
+        line-height: 1.6;
+    }
+
+    /* Emergency Box */
+    .emergency-box {
+        background: linear-gradient(135deg, #005c9c 0%, #0076c8 100%);
+        padding: 1.5rem 3rem;
+        border-radius: 50px;
+        display: inline-flex;
+        align-items: center;
+        gap: 1.5rem;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        box-shadow: 0 10px 25px rgba(0, 92, 156, 0.3);
+        border: 2px solid rgba(255, 255, 255, 0.1);
+        text-decoration: none;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .emergency-box:hover {
+        transform: translateY(-5px) scale(1.03);
+        box-shadow: 0 15px 35px rgba(0, 92, 156, 0.4);
+    }
+
+    .emergency-icon {
+        background: rgba(255, 255, 255, 0.2);
+        width: 54px;
+        height: 54px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: pulse 2s infinite;
+    }
+
+    .emergency-icon svg {
+        width: 28px;
+        height: 28px;
+        fill: #fff;
+    }
+
+    .emergency-text {
+        color: #fff;
+        text-align: left;
+    }
+
+    .emergency-label {
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-weight: 500;
+        display: block;
+    }
+
+    .emergency-number {
+        font-size: 1.8rem;
+        font-weight: 900;
+        display: block;
+    }
+
+    @keyframes pulse {
+        0% {
+            transform: scale(1);
+            box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.4);
+        }
+        70% {
+            transform: scale(1.1);
+            box-shadow: 0 0 0 12px rgba(255, 255, 255, 0);
+        }
+        100% {
+            transform: scale(1);
+            box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+        }
+    }
+
+    /* Intro & Gallery Layout */
+    .two-columns-with-gallery {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        align-items: center;
+    }
+
+    .gallery-grid-beside {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+
+    @media (min-width: 992px) {
+        .two-columns-with-gallery {
+            grid-template-columns: 1fr 1.2fr;
+        }
+    }
+
+    /* Standard Two Columns */
+    .info-columns {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2.5rem;
+    }
+
+    .styled-img {
+        width: 100%;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .intro-description p,
+    .content-section p {
+        font-size: 1.15rem;
+        line-height: 1.8;
+        font-weight: 300;
+        margin-bottom: 1.5rem;
+        color: #444;
+    }
+
+    .bullet-list {
+        list-style: none;
+        padding-left: 1.5rem;
+    }
+
+    .bullet-list li {
+        margin-bottom: 0.6rem;
+        position: relative;
+        font-size: 1.1rem;
+    }
+
+    .bullet-list li::before {
+        content: "✔";
+        position: absolute;
+        left: -1.5rem;
+        color: #0076c8;
+        font-weight: 900;
+    }
+
+    /* Boxes */
+    .alert-info-box {
+        background: #e7f3ff;
+        padding: 1.5rem;
+        border-radius: 12px;
+        border-left: 5px solid #0076c8;
+        color: #004085;
+    }
+
+    .alert-warning-box {
+        background: #fff3cd;
+        padding: 1.5rem;
+        border-radius: 12px;
+        border-left: 5px solid #ffc107;
+        color: #856404;
+    }
+
+    .guarantee-box {
+        background: #f8f9fa;
+        padding: 2.5rem;
+        border-radius: 20px;
+        border: 1px solid #eee;
+    }
+
+    /* Brand Grid */
+    .brand-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+        gap: 1rem;
+    }
+
+    .brand-grid a {
+        background: #fff;
+        padding: 0.8rem;
+        border-radius: 8px;
+        border: 1px solid #eee;
+        color: #061d57;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.2s ease;
+    }
+
+    .brand-grid a:hover {
+        background: #0076c8;
+        color: #fff;
+        transform: translateY(-3px);
+    }
+
+    @media (max-width: 576px) {
+        .emergency-box {
+            padding: 1rem 1.5rem;
+            width: 100%;
+            border-radius: 12px;
+            justify-content: center;
+        }
+        .emergency-number {
+            font-size: 1.4rem;
+        }
+        .section-title {
+            font-size: 1.8rem;
+        }
+    }
+</style>

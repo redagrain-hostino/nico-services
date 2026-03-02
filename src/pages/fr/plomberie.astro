@@ -1,0 +1,425 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import PageHeader from "../../components/PageHeader.astro";
+import StarRating from "../../components/StarRating.astro";
+import ContactBanner from "../../components/ContactBanner.astro";
+import Counter from "../../components/Counter.astro";
+import Services from "../../components/Services.astro";
+---
+
+<Layout title="Nico Services - Plombier Agréé">
+    <PageHeader title="Plomberie" />
+
+    <div class="page-container">
+        <div class="page-content-wrapper">
+            <!-- Intro Section -->
+            <section class="content-section text-center section-spacing">
+                <h2 class="section-title">
+                    Plombier Agréé disponible 24h/24 et 7j/7
+                </h2>
+                <h5 class="subtitle text-muted mb-4">
+                    Nico services est une entreprise belge disposant de
+                    techniciens plombiers à travers toute la Belgique.
+                </h5>
+
+                <a href="tel:+32472808035" class="emergency-box mt-4">
+                    <div class="emergency-icon">
+                        <svg
+                            viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"
+                            ></path>
+                        </svg>
+                    </div>
+                    <div class="emergency-text">
+                        <span class="emergency-label">Numéro d'urgence</span>
+                        <span class="emergency-number">+32 472 808 035</span>
+                    </div>
+                </a>
+
+                <div class="intro-description mt-5" style="text-align: left;">
+                    <p>
+                        Fuite d’eau, réparation tuyauterie, dégâts des eaux,
+                        production d’eau chaude, robinet qui fuit, wc qui coule,
+                        … Nos experts se feront un plaisir de vous trouver une
+                        solution simple, rapide et efficace à tous vos
+                        problèmes.
+                    </p>
+                    <p>
+                        Evitez les mauvaises surprises ou les gros dégâts
+                        difficilement réparables. Un souci ? Faites appel à nos
+                        experts, nous identifierons le problème et définirons
+                        ensemble sa solution.
+                    </p>
+                    <p>
+                        <strong>Vous avez besoin d’un dépannage urgent ?</strong
+                        > Nico Services répond à tous vos besoins en plomberie.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Services List -->
+            <section class="content-section section-spacing">
+                <h2 class="section-title-small text-center mb-4">
+                    Nous effectuons les services suivants :
+                </h2>
+                <div class="services-list-grid">
+                    <ul class="bullet-list">
+                        <li>Détection de fuite d’eau</li>
+                        <li>Réparation tuyauterie</li>
+                        <li>Réparation dégâts des eaux</li>
+                    </ul>
+                    <ul class="bullet-list">
+                        <li>Dépannage d’eau chaude</li>
+                        <li>Remplacement/réparation robinet qui fuit</li>
+                        <li>Dépannage/remplacement d’un WC qui coule</li>
+                    </ul>
+                </div>
+                <div class="gallery-grid-beside mb-5 mt-5">
+                    <img
+                        src="https://nico-services.be/wp-content/uploads/2020/05/262144-P4LQVR-961-min-1024x683.jpg"
+                        alt="Plumbing Work 1"
+                        class="styled-img"
+                    />
+                    <img
+                        src="https://nico-services.be/wp-content/uploads/2020/05/261889-P4LPO0-514-min-1024x683.jpg"
+                        alt="Plumbing Work 2"
+                        class="styled-img"
+                    />
+                </div>
+                <div class="alert-info-box mt-4 text-center">
+                    <p class="mb-0">
+                        Nous n’utilisons que des matériaux de marques reconnues.
+                        Notre travail est propre, rapide et durable.
+                        <strong>Nos travaux sont garantis 24 mois.</strong>
+                    </p>
+                </div>
+            </section>
+
+            <!-- Nos Services (Using Component) -->
+            <Services />
+
+            <!-- Proximity Service -->
+            <section class="content-section section-spacing">
+                <div class="proximity-box">
+                    <h2 class="section-title-small text-center mb-4">
+                        Plomberie - Service de proximité
+                    </h2>
+                    <div class="proximity-links">
+                        <a
+                            href="/fr/votre-plombier-sur-tout-bruxelles-et-aux-alentours/"
+                            >Plombier Bruxelles</a
+                        >
+                        <a
+                            href="/fr/votre-plombier-sur-waterloo-et-aux-alentours/"
+                            >Plombier Waterloo</a
+                        >
+                        <a
+                            href="/fr/votre-plombier-sur-tubize-et-aux-alentours/"
+                            >Plombier Tubize</a
+                        >
+                        <a href="/fr/votre-plombier-sur-mons-et-aux-alentours/"
+                            >Plombier Mons</a
+                        >
+                        <a
+                            href="/fr/votre-plombier-sur-charleroi-et-aux-alentours/"
+                            >Plombier Charleroi</a
+                        >
+                        <a href="/fr/votre-plombier-sur-namur-et-aux-alentours/"
+                            >Plombier Namur</a
+                        >
+                        <a href="/fr/votre-plombier-sur-ath-et-aux-alentours/"
+                            >Plombier Ath</a
+                        >
+                        <a href="/fr/votre-plombier-sur-liege-et-aux-alentours/"
+                            >Plombier Liège</a
+                        >
+                        <a href="/fr/votre-plombier-sur-arlon-et-aux-alentours/"
+                            >Plombier Arlon</a
+                        >
+                        <a
+                            href="/fr/votre-plombier-sur-manage-et-aux-alentours/"
+                            >Plombier Manage</a
+                        >
+                        <a
+                            href="/fr/votre-plombier-sur-la-louviere-et-aux-alentours/"
+                            >Plombier La Louvière</a
+                        >
+                        <a
+                            href="/fr/votre-plombier-sur-mouscron-et-aux-alentours/"
+                            >Plombier Mouscron</a
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <div class="mt-5 text-center">
+                <StarRating score={5} votes={22} />
+            </div>
+        </div>
+    </div>
+
+    <Counter />
+    <ContactBanner />
+</Layout>
+
+<style>
+    /* Global Container Styles */
+    .page-container {
+        width: 100%;
+        padding: 4rem 1.5rem;
+        box-sizing: border-box;
+    }
+
+    .page-content-wrapper {
+        max-width: 1140px;
+        margin: 0 auto;
+        color: #061d57;
+        font-family: "Renner", sans-serif;
+    }
+
+    /* Spacing & Utilities */
+    .section-spacing {
+        margin-bottom: 5rem;
+    }
+
+    .mb-4 {
+        margin-bottom: 1.5rem;
+    }
+    .mt-4 {
+        margin-top: 1.5rem;
+    }
+    .mt-5 {
+        margin-top: 3rem;
+    }
+
+    .text-center {
+        text-align: center;
+    }
+    .text-muted {
+        color: #6c757d;
+    }
+
+    /* Titles */
+    .section-title {
+        color: #061d57;
+        font-size: 2.5rem;
+        font-weight: 900;
+        margin-bottom: 2rem;
+        text-transform: uppercase;
+        line-height: 1.2;
+    }
+
+    .section-title-small {
+        color: #061d57;
+        font-size: 1.8rem;
+        font-weight: 700;
+        margin-bottom: 1.2rem;
+    }
+
+    .subtitle {
+        font-style: italic;
+        font-weight: 300;
+        font-size: 1.3rem;
+        line-height: 1.6;
+    }
+
+    /* Emergency Box */
+    .emergency-box {
+        background: linear-gradient(135deg, #005c9c 0%, #0076c8 100%);
+        padding: 1.5rem 3rem;
+        border-radius: 50px;
+        display: inline-flex;
+        align-items: center;
+        gap: 1.5rem;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        box-shadow: 0 10px 25px rgba(0, 92, 156, 0.3);
+        border: 2px solid rgba(255, 255, 255, 0.1);
+        text-decoration: none;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .emergency-box:hover {
+        transform: translateY(-5px) scale(1.03);
+        box-shadow: 0 15px 35px rgba(0, 92, 156, 0.4);
+    }
+
+    .emergency-icon {
+        background: rgba(255, 255, 255, 0.2);
+        width: 54px;
+        height: 54px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: pulse 2s infinite;
+    }
+
+    .emergency-icon svg {
+        width: 28px;
+        height: 28px;
+        fill: #fff;
+    }
+
+    .emergency-text {
+        color: #fff;
+        text-align: left;
+    }
+
+    .emergency-label {
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-weight: 500;
+        display: block;
+    }
+
+    .emergency-number {
+        font-size: 1.8rem;
+        font-weight: 900;
+        display: block;
+    }
+
+    @keyframes pulse {
+        0% {
+            transform: scale(1);
+            box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.4);
+        }
+        70% {
+            transform: scale(1.1);
+            box-shadow: 0 0 0 12px rgba(255, 255, 255, 0);
+        }
+        100% {
+            transform: scale(1);
+            box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+        }
+    }
+
+    /* Intro Description */
+    .intro-description p {
+        font-size: 1.15rem;
+        line-height: 1.8;
+        font-weight: 300;
+        margin-bottom: 1.5rem;
+        color: #444;
+    }
+
+    /* Intro & Gallery Layout */
+    .two-columns-with-gallery {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        align-items: center;
+    }
+
+    .gallery-grid-beside {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+
+    @media (min-width: 992px) {
+        .two-columns-with-gallery {
+            grid-template-columns: 1fr 1.2fr;
+        }
+    }
+
+    /* Standard Two Columns */
+    .info-columns {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2.5rem;
+    }
+
+    /* Services List Grid */
+    .bullet-list {
+        list-style: none;
+        padding-left: 2rem;
+    }
+
+    .bullet-list li {
+        margin-bottom: 0.8rem;
+        position: relative;
+        font-size: 1.1rem;
+        font-weight: 400;
+    }
+
+    .bullet-list li::before {
+        content: "✔";
+        position: absolute;
+        left: -2rem;
+        color: #0076c8;
+        font-weight: 900;
+    }
+
+    .alert-info-box {
+        background: #e7f3ff;
+        padding: 1.5rem;
+        border-radius: 12px;
+        border-left: 5px solid #0076c8;
+        color: #004085;
+        font-size: 1.1rem;
+    }
+
+    .styled-img {
+        width: 100%;
+        height: auto;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+    }
+
+    .styled-img:hover {
+        transform: scale(1.02);
+    }
+
+    /* Proximity Box */
+    .proximity-box {
+        background: #f9f9f9;
+        padding: 4rem 2rem;
+        border-radius: 25px;
+        border: 1px dashed #ccc;
+    }
+
+    .proximity-links {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 1.5rem;
+        text-align: center;
+    }
+
+    .proximity-links a {
+        color: #061d57;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 1.1rem;
+        transition: color 0.2s;
+        padding: 0.5rem;
+    }
+
+    .proximity-links a:hover {
+        color: #0076c8;
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    @media (max-width: 576px) {
+        .emergency-box {
+            padding: 1rem 1.5rem;
+            width: 100%;
+            border-radius: 12px;
+            justify-content: center;
+            gap: 1rem;
+        }
+        .emergency-number {
+            font-size: 1.4rem;
+        }
+        .section-title {
+            font-size: 1.8rem;
+        }
+    }
+</style>

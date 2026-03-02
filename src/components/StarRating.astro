@@ -1,5 +1,10 @@
 ---
+interface Props {
+    score?: number;
+    votes?: number;
+}
 
+const { score = 5, votes = 10 } = Astro.props;
 ---
 
 <div class="star-rating-container">
@@ -30,7 +35,7 @@
             ></path>
         </svg>
     </div>
-    <div class="rating-legend">5/5 - (10 votes)</div>
+    <div class="rating-legend">{score}/5 - ({votes} votes)</div>
 </div>
 
 <style>

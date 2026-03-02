@@ -1,0 +1,245 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import PageHeader from "../../components/PageHeader.astro";
+import StarRating from "../../components/StarRating.astro";
+import ContactBanner from "../../components/ContactBanner.astro";
+import Counter from "../../components/Counter.astro";
+---
+
+<Layout title="Nico Services - Atlantic">
+    <div class="brand-banner">
+        <img
+            src="https://nico-services.be/wp-content/uploads/2020/05/banniere-atlantic-min.jpg"
+            alt="Atlantic"
+            class="img-fluid"
+        />
+    </div>
+
+    <div class="page-container">
+        <div class="page-content-wrapper">
+            <!-- Intro Section -->
+            <section class="content-section text-center section-spacing">
+                <h2 class="section-title">
+                    Dépannage, réparation, installation et entretien chaudière <span
+                        class="text-primary">Atlantic</span
+                    >
+                </h2>
+
+                <div class="intro-description mt-5" style="text-align: left;">
+                    <p>
+                        Nous dépannons votre chaudière <strong>Atlantic</strong> en
+                        urgence dans toute la Belgique. L’intervention se fait par
+                        nos chauffagistes agréés <strong>Atlantic</strong>. Tous
+                        nos techniciens sont agréés et qualifiés pour la
+                        réparation, le dépannage et l’entretien de chaudières <strong
+                            >Atlantic</strong
+                        >. Notre équipe possède dans son stock toutes les pièces
+                        de remplacement nécessaires pour le dépannage et la
+                        réparation de chaudières <strong>Atlantic</strong>.
+                    </p>
+                    <p>
+                        Notre équipe intervient rapidement 7j/7 et 24 h/24 à
+                        tous moments. Nos techniciens mettent tout en œuvre pour
+                        rétablir votre eau chaude ou votre chauffage <strong
+                            >Atlantic</strong
+                        >.
+                    </p>
+                    <p>
+                        Nos experts sont aptes à réparer votre chaudière <strong
+                            >Atlantic</strong
+                        > gaz atmosphérique, à ventouse ou à condensation. Mais également
+                        le dépannage de chaudière <strong>Atlantic</strong> à condensation.
+                        Nous intervenons également pour l’entretien annuel de votre
+                        système de chauffage afin de garantir votre sérénité et votre
+                        confort.
+                    </p>
+
+                    <p class="text-center mt-4">
+                        N’hésitez pas à nous appeler pour prendre un rendez-vous
+                        ou pour une intervention urgente au <strong
+                            ><a href="tel:+32472808035">+32 472 808 035</a
+                            ></strong
+                        >.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Entretien Section -->
+            <section class="content-section section-spacing">
+                <div class="info-columns">
+                    <div class="info-box">
+                        <h2 class="section-title-small">
+                            Entretien chaudière Atlantic
+                        </h2>
+                        <p>
+                            Il est rendu obligatoire par la loi d’effectuer un
+                            entretien de votre chaudière chaque année.
+                            Entretenir votre chaudière vous garantit son
+                            fonctionnement sur le long terme et assure votre
+                            confort à la maison.
+                        </p>
+                    </div>
+
+                    <div class="info-box alert-info-box">
+                        <h2
+                            class="section-title-small"
+                            style="font-size: 1.5rem;"
+                        >
+                            Comment se déroule un entretien ?
+                        </h2>
+                        <ol class="numbered-list">
+                            <li>
+                                Vérification de l’état général de la chaudière
+                            </li>
+                            <li>Nettoyage en profondeur</li>
+                            <li>Passage en revue détaillé</li>
+                            <li>Derniers réglages et vérifications</li>
+                            <li>Remise de l’attestation</li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+
+            <div class="mt-5 text-center">
+                <StarRating score={0} votes={0} />
+            </div>
+        </div>
+    </div>
+
+    <Counter />
+    <ContactBanner />
+</Layout>
+
+<style>
+    /* Global Container Styles */
+    .brand-banner {
+        width: 100%;
+        max-height: 400px;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #f8f9fa;
+        border-bottom: 1px solid #eee;
+    }
+
+    .brand-banner img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .page-container {
+        width: 100%;
+        padding: 4rem 1.5rem;
+        box-sizing: border-box;
+    }
+
+    .page-content-wrapper {
+        max-width: 1140px;
+        margin: 0 auto;
+        color: #061d57;
+        font-family: "Renner", sans-serif;
+    }
+
+    /* Spacing & Utilities */
+    .section-spacing {
+        margin-bottom: 5rem;
+    }
+
+    .mt-4 {
+        margin-top: 1.5rem;
+    }
+
+    .mt-5 {
+        margin-top: 3rem;
+    }
+
+    .text-center {
+        text-align: center;
+    }
+
+    .text-primary {
+        color: #0076c8;
+    }
+
+    .font-bold {
+        font-weight: 700;
+    }
+
+    /* Titles */
+    .section-title {
+        color: #061d57;
+        font-size: 2.2rem;
+        font-weight: 900;
+        margin-bottom: 2rem;
+        text-transform: uppercase;
+        line-height: 1.2;
+    }
+
+    .section-title-small {
+        color: #061d57;
+        font-size: 1.8rem;
+        font-weight: 700;
+        margin-bottom: 1.2rem;
+    }
+
+    /* Content Styling */
+    .intro-description p,
+    .content-section p {
+        font-size: 1.15rem;
+        line-height: 1.8;
+        font-weight: 300;
+        margin-bottom: 1.5rem;
+        color: #444;
+    }
+
+    .intro-description a {
+        color: #0076c8;
+        text-decoration: none;
+    }
+
+    .intro-description a:hover {
+        text-decoration: underline;
+    }
+
+    /* Standard Two Columns */
+    .info-columns {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2.5rem;
+    }
+
+    /* Lists */
+    .numbered-list {
+        padding-left: 1.5rem;
+        font-size: 1.1rem;
+        color: #444;
+        line-height: 1.8;
+        font-weight: 300;
+    }
+
+    .numbered-list li {
+        margin-bottom: 0.5rem;
+    }
+
+    /* Boxes */
+    .alert-info-box {
+        background: #e7f3ff;
+        padding: 2rem;
+        border-radius: 12px;
+        border-left: 5px solid #0076c8;
+        color: #004085;
+    }
+
+    .alert-info-box p,
+    .alert-info-box .numbered-list {
+        color: #004085;
+    }
+
+    @media (max-width: 576px) {
+        .section-title {
+            font-size: 1.8rem;
+        }
+    }
+</style>
